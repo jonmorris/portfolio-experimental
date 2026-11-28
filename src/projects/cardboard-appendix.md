@@ -1,5 +1,5 @@
 ---
-title: "Rulebooks you can actually look things up in"
+title: "A rulebook for everyone at the table"
 name: "Cardboard Appendix"
 type: side
 year: 2026

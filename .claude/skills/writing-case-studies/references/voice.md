@@ -163,7 +163,11 @@ back this up, and add a few things:
   - **The work, verb first**, naming what was hard: "Shipping a full AI
     product as a team of one".
   - **What it is, as a point of view**: "A more caring computer". Jon's two
-    favourites are closest to this kind.
+    favourites are closest to this kind, and so is the one he called the
+    strongest so far for Cardboard Appendix: "A rulebook for everyone at the
+    table". He rejected verb-first options for it ("Putting rulebooks online
+    without changing a word", "Rebuilding rulebooks for the middle of the
+    game").
 - Plain and declarative. No puns, no cleverness for its own sake.
 
 What fails: ad copy ("Rulebooks you can actually look things up in"), jokey
