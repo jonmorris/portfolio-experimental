@@ -297,3 +297,5 @@ These three are "the things that a website offers that a rulebook can't".
 
 **Games live (Jon, 2026-11-28):** 20.
 **Screenshots (Jon, 2026-11-28):** `ca-indonesia.png` and `ca-indonesia-nav.png` show a previous iteration of the site.
+
+**Feedback round (2026-11-28):** rewritten after a ChatGPT review Jon shared: learning vs lookup made the central idea; navigation/search and the publishing system restored from this file (sections 6 and 7); results split into shipped, learned and still to prove; analytics defence replaced with success measures. Still needed from Jon: two or three specific observations from casual testing, and current screenshots (hero, search, pagination before/after, admin).
