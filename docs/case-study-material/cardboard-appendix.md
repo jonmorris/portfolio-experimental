@@ -282,3 +282,10 @@ Evidence CS lists as not captured yet (`[ ]`): phone-and-desktop hero (§1); a r
 These three are "the things that a website offers that a rulebook can't".
 4. Bookmarks.
 5. Future: the site's own content and tools that don't exist anywhere else (calculators, card references). Once the basics are down, Jon sees these as the real differentiators.
+
+**Hand extraction vs AI extraction (the hardest call).**
+- A worthwhile experiment, because extraction isn't straightforward: text and images accurately and in the right order, plus rules for diagrams, asides and other print-layout features.
+- A human could just do it. They have all the context, and their limits are typing speed and hours in the day. The AI can't just read and understand the nuances; it has to be taught each one.
+- Jon bets the AI will eventually outpace one person's output. For the rulebooks done so far, he may not have reached that point yet. For text-based ones he could have copy-pasted, then gone back through and copy-edited the layout artifacts.
+- The main reason it's been slow: every new rulebook or system iteration teaches the AI a better way, and then the earlier books need rerunning. Each book improved on the last, with errors along the way and redos. It was never one extraction and done.
+- Now: a rerun of every book that has taken multiple days. Jon hopes that afterwards the extraction system is at or close to 1.0, the next rulebook goes smoothly, and the earlier ones are good enough that they never need rerunning.
