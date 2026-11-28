@@ -8,19 +8,19 @@ sortYear: 2026
 role: "Founder & Designer"
 link: "https://www.cardboardappendix.com"
 skills: ["Product Strategy", "UX Design", "UI Design", "Information Architecture", "Content Design"]
-summary: "A website that puts board game rulebooks on your phone, searchable and linked. Live in beta with 20 games."
+summary: "A free library of official board game rules: searchable, cross-linked and readable on a phone. 20 games are live in beta."
 order: 0
 ---
 
 <!-- Hero to capture: a rulebook page on a phone and on a desktop, side by side. -->
 
-Halfway through a long first game, the one rulebook is going around the table and nobody can remember which section covers mergers. That's the moment [Cardboard Appendix](https://www.cardboardappendix.com) is for. It isn't finished, and I don't yet know whether people will reach for it before the book.
+Rulebooks are written to teach a game, but most of the time people open them mid-game to settle a question, and that's where they fail. I designed [Cardboard Appendix](https://www.cardboardappendix.com) around that moment. I make every design decision, and an AI coding agent writes the code. Getting it to look like a plain page of text took permission for every game, an extraction process that can't change a word, and dropping a design I liked. Whether players will reach for it before the book is still open.
 
 <!-- First image in the body: the content admin, to show the work behind the plain pages. -->
 
 ## My role
 
-It started in 2017 as teaching notes for my game group and became a proper site in 2023. I make the design decisions. I built the first versions myself, a PHP site with every rulebook retyped by hand. Now Claude, an AI coding agent, writes the code and runs the text extraction.
+It started in 2017 as teaching notes for my game group and became a proper site in 2023. I built the first versions myself, a PHP site with every rulebook retyped by hand. Now Claude, the coding agent, also runs the text extraction.
 
 <figure class="cs-figure cs-figure--two-up">
   <div class="cs-figure__pair">
@@ -32,7 +32,7 @@ It started in 2017 as teaching notes for my game group and became a proper site 
 
 ## The problem
 
-Rulebooks are written to teach a game before you play. At the table you use them to look things up, and they're bad at that. There's one copy. Some games split the rules across several books. A PDF helps if it's searchable, but some are just pictures of pages, and on a phone you're pinching and scrolling sideways.
+At the table, a rulebook fails in a few specific ways. There's one copy. Some games split the rules across several books. A PDF helps if it's searchable, but some are just pictures of pages, and on a phone you're pinching and scrolling sideways.
 
 I make websites, and a rulebook is just a document. A website can search, give everyone a copy, and link a rule to the rules it mentions. A book can't do any of that.
 
