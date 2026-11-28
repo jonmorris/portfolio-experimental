@@ -102,10 +102,12 @@ to draft.
 
 ### 5. Draft, then edit hard
 
-Draft fast to the template, following the guide's rules: open on the situation
-with a concrete fact, no preamble; process only where it changed a decision;
+Draft fast to the template, following the guide's rules: a top block that
+works alone (problem, what shipped, the result, plus role, team and year);
+open on the situation with a concrete fact, no preamble; process only where it changed a decision;
 each decision told as a chain of reasoning with its trade-off; numbers pulled
-out of paragraphs; headings as short takeaways, not generic labels.
+out of paragraphs; with no metrics, use the honest alternatives in the guide's
+rule 14, never an invented number; headings as short takeaways, not generic labels.
 
 Length: aim for about 600 to 1,000 words. The guide's sources range from a few
 hundred (Meta, Taylor) to about 2,000 (Simon Pan); the top block carries the
