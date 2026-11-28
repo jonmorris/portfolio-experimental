@@ -274,3 +274,11 @@ Evidence CS lists as not captured yet (`[ ]`): phone-and-desktop hero (§1); a r
 - That was deliberate. The minimum requirement, which was hit, was "rulebook text live": one column, in order, so the concept of a rulebook as a website could be tested, then built in public.
 - The question it's meant to answer: where is the spillover point where people reach for the website instead of the rulebook? Can it be found?
 - The risk Jon cares about most: someone reaches for the site, fails to find what they need, goes back to the rulebook, and has now lost even more time. "Is this a viable tool?" is still open.
+
+**What makes it worth reaching for over the PDF (Jon's ranking).**
+1. Search.
+2. Everyone at the table effectively has a copy of every book.
+3. Linked rule references.
+These three are "the things that a website offers that a rulebook can't".
+4. Bookmarks.
+5. Future: the site's own content and tools that don't exist anywhere else (calculators, card references). Once the basics are down, Jon sees these as the real differentiators.
