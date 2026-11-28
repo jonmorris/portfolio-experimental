@@ -14,7 +14,7 @@ order: 0
 
 <!-- Hero to capture: a rulebook page on a phone and on a desktop, side by side. -->
 
-It looks like I copy-pasted a PDF into [Cardboard Appendix](https://www.cardboardappendix.com). Getting it to look that simple meant asking publishers for permission, building an extraction process that doesn't change a single word of the rules, and redesigning the core of it more than once. It's live in beta with [[number of games]] games. Whether people will actually reach for it instead of the rulebook is still the open question.
+It looks like I copy-pasted a PDF into [Cardboard Appendix](https://www.cardboardappendix.com). Getting it to look that simple meant asking publishers for permission, building an extraction process that doesn't change a single word of the rules, and redesigning the core of it more than once. It's live in beta with 20 games. Whether people will actually reach for it instead of the rulebook is still the open question.
 
 <!-- First image in the body: the content admin, to show the work behind the plain pages. -->
 
@@ -84,7 +84,7 @@ Search, everyone at the table having a copy of every book, and rules that link t
 
 ## Where it stands
 
-It's live, in beta, with [[number of games]] games. I've shown it to people and tested it casually with players, and the feedback has been positive. People are interested, but it's new and they don't quite know what to do with it yet. It's had thousands of visits, probably a lot of real people around the world, though I don't know how many were bots. A new host was blocking search engines for a while. That's fixed and pages are being indexed again.
+It's live, in beta, with 20 games. I've shown it to people and tested it casually with players, and the feedback has been positive. People are interested, but it's new and they don't quite know what to do with it yet. It's had thousands of visits, probably a lot of real people around the world, though I don't know how many were bots. A new host was blocking search engines for a while. That's fixed and pages are being indexed again.
 
 I haven't set up proper analytics. It's a side project I'm building for myself, not a commercial product, so that hasn't been the priority. I'll get to it.
 

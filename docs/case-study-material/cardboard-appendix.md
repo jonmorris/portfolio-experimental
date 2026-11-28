@@ -294,3 +294,5 @@ These three are "the things that a website offers that a rulebook can't".
 - Jon **has** tested it with players, casually: he's shown it to people and talked to them, and got casual feedback. No formal testing sessions yet. This replaces "no testing with players" anywhere above.
 - Analytics hasn't been a priority, "for a variety of reasons". It's a side project he's building for himself, not a commercial product, so he'll get to it. He's aware everyone will say "you need analytics".
 - He's getting it to a viable state first. He could have tested more formally along the way and chose not to.
+
+**Games live (Jon, 2026-11-28):** 20.
