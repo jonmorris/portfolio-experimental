@@ -16,7 +16,7 @@ order: 1
   <figcaption>Better Trail's homepage as designed for launch.</figcaption>
 </figure>
 
-Better Trail reviews outdoor gear and earns money when readers click through and buy. Plenty of review sites like that are affiliate fronts that never tested anything. Better Trail's founders field-test everything, so the design problem was how a site paid by its sales links earns a reader's trust. I was the UX designer from kickoff to developer handoff, and the work came down to three things: trust on a site that sells, structure for a library that didn't exist yet, and pages that match what the reader is trying to do.
+Better Trail reviews outdoor gear and earns money when readers click through and buy. In my competitive research, plenty of review sites like that read as affiliate fronts, with little sign of real testing. Better Trail's founders field-test everything, so the design problem was how a site paid by its sales links earns a reader's trust. I was the UX designer from kickoff to developer handoff, and the work came down to three things: trust on a site that sells, structure for a library that didn't exist yet, and pages that match what the reader is trying to do.
 
 ## My role
 
@@ -32,16 +32,16 @@ There was no formal user research. The trust argument came from competitive rese
 
 ### Inform before selling
 
-The business runs on affiliate links, so the obvious layout puts a buy button on every product. I suggested holding the main affiliate links until after each product's summary and ratings, so readers get the verdict before anyone tries to sell them anything. The product name at the top is a quiet link to where you can buy it: easy to find when you're ready, but it doesn't read as an ad. The founders were open to it and we worked it out together. The likely cost is some clicks from people who'd have bought on sight.
+The business runs on affiliate links, so the obvious layout puts a buy button on every product. I suggested holding the main affiliate links until after each product's summary and ratings, so readers get the verdict before anyone tries to sell them anything. The product name at the top is a quiet link to where you can buy it: easy to find when you're ready, but it doesn't read as an ad. My argument was that trust was the site's real asset, and revenue would follow if the site lived up to the founders' testing. They were open to it and we worked it out together. The likely cost is some clicks from people who'd have bought on sight.
 
 <figure class="cs-figure">
   <img src="/assets/better-trail/better-trail-product-card-design.png" alt="Two gear guide product cards for the Patagonia Powder Town 3-in-1 ski jacket, collapsed and expanded: an underlined product name and price, a photo with a 3.9 rating, a one-paragraph verdict, and ratings for weather protection, warmth, comfort, breathability, durability and sustainability">
-  <figcaption>A gear guide product card. The verdict and ratings come first, and the product name is the only link to buy.</figcaption>
+  <figcaption>A gear guide product card. On the card the verdict and ratings come first and the product name is the only link. The main buy links sit further down, after the summary and ratings.</figcaption>
 </figure>
 
 ### Showing the testing
 
-The other half was proving the testing happened. I proposed Our Ratings Explained, a section on how products are tested and what each score means, along with a "how we test" overview. I pushed for pros and cons written like advice from a friend instead of spec-sheet language, and worked on how each product's ratings are shown.
+The other half was making the testing visible. I proposed Our Ratings Explained, a section on how products are tested and what each score means, along with a "how we test" overview. I pushed for pros and cons written like advice from a friend instead of spec-sheet language, and worked on how each product's ratings are shown.
 
 <figure class="cs-figure">
   <img src="/assets/better-trail/better-trail-ratings-explained.png" alt="The Our Ratings Explained section of a gear guide">
@@ -70,7 +70,7 @@ The content needed the same room to grow. Gear guides, reviews and opinion piece
 
 A gear guide helps you explore: it ranks and compares every product in a category, like all the ski jackets. A review helps you judge one product. My first plan was to make the review match the guide, for consistency, and that's where the shared system bent. In practice the two needed to look different, so readers could tell which kind of page they were on and each could be shaped for its job.
 
-We tried a few layouts and landed on something close to a shopping product page: photos and details side by side. Better Trail shoots its own photography in the field, and someone reading a single review is, in the end, shopping.
+We tried a few layouts and landed on something close to a shopping product page: photos and details side by side. Better Trail shoots its own photography in the field, and my working assumption was that someone reading a single review is usually close to buying.
 
 <figure class="cs-figure cs-figure--wide">
   <img src="/assets/better-trail/better-trail-individual-review.png" alt="The individual product review template">
