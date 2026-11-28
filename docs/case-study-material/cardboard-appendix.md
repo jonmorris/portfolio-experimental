@@ -296,3 +296,4 @@ These three are "the things that a website offers that a rulebook can't".
 - He's getting it to a viable state first. He could have tested more formally along the way and chose not to.
 
 **Games live (Jon, 2026-11-28):** 20.
+**Screenshots (Jon, 2026-11-28):** `ca-indonesia.png` and `ca-indonesia-nav.png` show a previous iteration of the site.

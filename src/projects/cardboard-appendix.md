@@ -27,7 +27,7 @@ It's my own project. I started it properly in 2023, though the idea goes back to
     <img src="/assets/cardboard-appendix/ca-indonesia.png" alt="An Indonesia game page from the earlier site, with links to a PDF rulebook, digital rulebook, player aid, teaching script, rules refresher, glossary, rules updates, common mistakes and strategy">
     <img src="/assets/cardboard-appendix/ca-indonesia-nav.png" alt="The earlier site's menu for Indonesia, with chapters in one column and the digital rulebook's sections in another">
   </div>
-  <figcaption>The earlier, hand-built version. Every game had a long list of document types, most of which I'd have had to write myself. The current site starts with the official rules and builds out from there. [[Confirm these are the earlier site.]]</figcaption>
+  <figcaption>An earlier, hand-built version of the site. Every game had a long list of document types, most of which I'd have had to write myself. The current site starts with the official rules and builds out from there.</figcaption>
 </figure>
 
 ## The problem
