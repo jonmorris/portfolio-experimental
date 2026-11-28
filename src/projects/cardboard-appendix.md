@@ -8,92 +8,72 @@ sortYear: 2026
 role: "Founder & Designer"
 link: "https://www.cardboardappendix.com"
 skills: ["Product Strategy", "UX Design", "UI Design", "Information Architecture", "Content Design"]
-summary: "Board game rulebooks as searchable web pages, so everyone at the table can look up a rule on their own phone. My own project, live in beta, designed by me and built with an AI coding agent."
+summary: "Board game rulebooks rebuilt as websites you can search on your phone. My own project, live in beta with 20 games."
 order: 0
 ---
 
 <!-- Hero to capture: a rulebook page on a phone and on a desktop, side by side. -->
 
-It looks like I copy-pasted a PDF into [Cardboard Appendix](https://www.cardboardappendix.com). Getting it to look that simple meant asking publishers for permission, building an extraction process that doesn't change a single word of the rules, and redesigning the core of it more than once. It's live in beta with 20 games. Whether people will actually reach for it instead of the rulebook is still the open question.
+Halfway through a long first game, the one rulebook is going around the table and nobody can remember which section covers mergers. That's the moment [Cardboard Appendix](https://www.cardboardappendix.com) is for. It isn't finished, and I don't yet know whether people will reach for it before the book.
 
 <!-- First image in the body: the content admin, to show the work behind the plain pages. -->
 
 ## My role
 
-It's my own project. I started it properly in 2023, though the idea goes back to 2017, when I was writing teaching notes for my game group. On the first versions I did everything: the design, a hand-built PHP template system, and retyping every rulebook by hand. Now I set the direction and make the design decisions, and Claude, an AI coding agent, writes the code and runs the extraction. Every game on the site is there with permission from its publisher or designer.
+It started in 2017 as teaching notes for my game group and became a proper site in 2023. I make the design decisions. I built the first versions myself, a PHP site with every rulebook retyped by hand. Now Claude, an AI coding agent, writes the code and runs the text extraction.
 
 <figure class="cs-figure cs-figure--two-up">
   <div class="cs-figure__pair">
     <img src="/assets/cardboard-appendix/ca-indonesia.png" alt="An Indonesia game page from the earlier site, with links to a PDF rulebook, digital rulebook, player aid, teaching script, rules refresher, glossary, rules updates, common mistakes and strategy">
     <img src="/assets/cardboard-appendix/ca-indonesia-nav.png" alt="The earlier site's menu for Indonesia, with chapters in one column and the digital rulebook's sections in another">
   </div>
-  <figcaption>An earlier, hand-built version of the site. Every game had a long list of document types, most of which I'd have had to write myself. The current site starts with the official rules and builds out from there.</figcaption>
+  <figcaption>The earlier version. Each game had a long list of documents I'd have had to write myself. The current site starts from the official rules.</figcaption>
 </figure>
 
 ## The problem
 
-Rulebooks are written to teach you the game before you play. Most of the time, though, they get used during the game, to look something up, and they're bad at that. There's one copy for the whole table. Some games split the rules across several books, so first you have to work out which book. A long rulebook you only learn your way around by muscle memory, usually during a long first game. A PDF helps a bit, if it's searchable. Some are just pictures of pages. On a phone it's pinching, zooming and scrolling sideways.
+Rulebooks are written to teach a game before you play. At the table you use them to look things up, and they're bad at that. There's one copy. Some games split the rules across several books. A PDF helps if it's searchable, but some are just pictures of pages, and on a phone you're pinching and scrolling sideways.
 
-I make websites, and this is just a document. So the idea was simple: make the rules a responsive, accessible, searchable site, and everyone at the table has every book.
-
-There's a second part I haven't built yet. For heavy games like Indonesia I write my own teaching scripts and notes, so I don't get rusty between plays. Some games ship with that kind of thing (Root does it well), but most don't. Doing that across lots of games is the next phase, once the official rules are in good shape.
+I make websites, and a rulebook is just a document. A website can search, give everyone a copy, and link a rule to the rules it mentions. A book can't do any of that.
 
 ## Constraints
 
-Each game needs permission from its publisher or designer. Most have said yes, on the condition that the official rules are never behind a paywall, which is how I'd want it anyway. A few hesitate, because having the rules online might let people play without buying the game. Asking was stressful at first. My fallback plan was a site built only on my own content.
-
-The rules have to be exact. One wrong word can change a ruling, and after one error nobody trusts the site. Every rulebook is laid out differently, some PDFs are only images, and I don't have the original art files. It's a side project, so it runs on my own time. And I pick the games: ones I have permission for and want to play. Those tend to be heavy and complex, because they're the ones you actually need to look things up in. Nobody needs the rules to poker.
+Every game needs permission from its publisher or designer. Most said yes, on the condition that the official rules are never behind a paywall, which suits me. The text has to be exact, because one wrong word changes a ruling. And every rulebook is laid out differently, without the original art files to work from.
 
 ## Decisions
 
-I launched with one game and one rulebook, as plain text in one column, in the same order as the printed book. That was the minimum: rulebook text, live, so I could find out whether a rulebook as a website made sense at all, and then build it out in public. Everything below came after that. Right now I'm partway through a redesign of the core of it (content layout, navigation and taxonomy) before adding more features.
+### I shipped plain text first
 
-### One long page, after I talked myself out of pages
+I launched with one game: its rules in a single column, in the order of the printed book. No diagrams, no asides, none of the inline icons rulebooks lean on. I wanted to know whether anyone would use a rulebook on a website before building a content system for books that each work differently.
 
-Early on I split each rulebook into pages by section, with next and previous buttons. It felt organised. It was also arbitrary. Some sections are one paragraph and some are fifty. In one rulebook I ended up lumping all the short sections at the end onto one page, which broke the logic I'd made up in the first place.
+What I gave up is everything that depends on layout. Plenty of rulebooks on the site have no images yet. A set of components that handles every book without one-off styling is what I'm working on now.
 
-Really, I'd picked the mechanism before I looked at whether it made sense. I wanted to build next and previous, so the rulebook got paginated. Once I admitted that, it was pretty clear I was making the experience worse because of a feature I wanted to build. I pulled pagination out and made each rulebook one long page.
+### I picked the feature before the problem
 
-One page also means the browser's find-in-page covers the whole rulebook. Before I built site search, that was the search. Even now, I think a lot of people looking for a keyword will just hit find. Next and previous came back later, this time jumping between sections on the same page. The cost is page weight once a rulebook has a lot of images, and I still have to deal with that.
+Early versions split each rulebook into pages by section, with next and previous buttons. Sections run from one paragraph to fifty, so the pages were lopsided, and in one book I lumped the short end sections onto a single page, which broke my own rule.
+
+I'd paginated because I wanted to build next and previous. I chose the mechanism before checking it suited the content, and it made the site worse. So each rulebook became one long page, which also lets the browser's find-in-page search the whole book. Before I built site search, that was the only search, and plenty of people will keep using it. Next and previous came back as jumps between sections. The cost is page weight once the images are in, and I haven't solved that.
 
 <!-- Image to capture: a rulebook as one long page, or the section-to-section next and previous. -->
 
-### Getting around without going back
+### Faster by hand, for now
 
-At the table you jump between a game's documents a lot: the rulebook, the summary, the glossary, the index. I wanted you to be able to do that without hitting back or returning to the game's overview. When you're in a game, the main navigation adds that game's documents under the site's own menu, and the sidebar lists them next to the table of contents.
+Retyping and checking every rulebook doesn't work for thousands of games, so I built an AI extraction process. It writes a script for each rulebook that turns the print layout into clean text. AI tools kept trying to tidy the rules, shortening and rephrasing them, so the official text is now locked against edits.
 
-That's more than one way to the same place, on purpose. Some people will go back to the overview anyway, some will go to the main menu, and I'd rather they find it however they look. What I haven't decided is whether the main menu still needs the game's documents now that the sidebar and table of contents do that job. It might be cleaner to keep it for the site as a whole.
-
-### Plain text first, components later
-
-Every rulebook is its own snowflake: inline icons, asides, diagrams, odd tables. The goal is a set of content components that works for all of them, with no one-off styling for a single game. I haven't figured that out yet. For now almost everything sits in line, in one column. That was fine for the first question, which was whether anyone would use it at all. Images and asides are next, and plenty of rulebooks on the site don't have their images yet.
-
-### Typing rulebooks or teaching AI to do it
-
-At first I retyped and checked every rulebook by hand. That doesn't scale to thousands of games, so I built an AI extraction process. It writes a script for each rulebook that turns the print layout into one clean text file, and every mistake teaches it something, like the time it put spaces between the letters.
-
-A person with the rulebook in front of them can just do this. They know what an aside is and where a diagram goes. Their limit is typing speed and hours in the day. The AI has to be taught every one of those things. I'd bet it ends up faster than one person. For the rulebooks I've done so far, I'm not sure it was. For the text-heavy ones I could have copy-pasted and cleaned up the layout junk by hand.
-
-What made it slow is that every time the process got better, the earlier rulebooks needed rerunning. It was never one extraction and done. I'm in the middle of a rerun of everything right now, and it's taken several days. My hope is that this gets it close to a 1.0, the next rulebook goes smoothly, and the old ones are good enough to leave alone.
-
-AI tools also kept trying to tidy up the rules by shortening them, summarising them or fixing the grammar. For official rules that's the worst thing it could do, so I added protections that lock the official text. They've held up.
-
-### What makes it worth opening
-
-Search, everyone at the table having a copy of every book, and rules that link to the rules they mention. Those are the things a website can do that a printed rulebook can't. Bookmarks come after that. Later, the site's own teaching content and tools like calculators and card references, things that don't exist anywhere else. Once the basics are solid, I think those are what will set it apart.
+I'm not sure it has saved time yet. A person reading the book knows what an aside is and where a diagram goes. The AI has to be taught each of those, and every time the process improved, the earlier books had to be rerun. I'm partway through a rerun of all of them now, hoping it's the last. Over the long run I'd bet on it beating one person typing.
 
 ## Where it stands
 
-It's live, in beta, with 20 games. I've shown it to people and tested it casually with players, and the feedback has been positive. People are interested, but it's new and they don't quite know what to do with it yet. It's had thousands of visits, probably a lot of real people around the world, though I don't know how many were bots. A new host was blocking search engines for a while. That's fixed and pages are being indexed again.
+- 20 games live, in beta
+- Thousands of visits, with no way yet to tell how many were bots
+- Casual testing with players, and positive feedback
 
-I haven't set up proper analytics. It's a side project I'm building for myself, not a commercial product, so that hasn't been the priority. I'll get to it.
+People like it but don't quite know what to do with it yet. There are no analytics, since it's a personal project, not a product I sell. Next is a redesign of the layout and navigation, then more testing at the table.
 
-The big question is still open: is this a viable tool? The worst case is someone reaches for the site, can't find the rule, goes back to the rulebook, and has now lost more time than if they'd never tried. I want to find the point where people reach for the site first. There are also thousands of new games a year, and covering even a small share of them would take a lot more capacity than one person has.
+The worst case is someone reaches for the site, can't find the rule, goes back to the book, and has lost more time than if they'd never tried. Finding the point where people reach for the site first decides whether this is worth growing.
 
 ## What I'd do differently
 
-Look at the content before picking the mechanism. I'd have skipped the pagination detour.
+Look at the content before choosing the mechanism. Pagination was a detour I could have skipped.
 
-Give the AI the reasons along with the rules. I started out boxing it in with constraints, and the dead ends almost always came from too little context or rules with no reasons behind them, which left it guessing. Now I give it the goal, the context and how I'll judge the result, ask what it thinks it can do, and give it more room. It turns out that's how I should brief people too, and it's made me better at it.
-
-Every version taught me a lot, and each one was a lot better than the last.
+Explain the why to the AI. Early on I fenced it in with rules, and it guessed whenever a rule came without a reason. Giving it the goal and how I'll judge the result works better, and it turns out that's how I should brief people too.
