@@ -91,7 +91,7 @@ What's shipped:
 
 What I've learned: people like it, but it's new and they don't quite know what to do with it yet. [[Two or three specific things you saw players do in casual testing.]]
 
-What's still to prove: the worst case is someone reaches for the site, can't find the rule, goes back to the book, and has lost more time than if they'd never tried. So the measures that matter are how fast people find a rule, whether they get it right, how often they give up, and whether they'd pick the site over the book next time. Next is a redesign of the layout and navigation, then testing at the table against those.
+What's still to prove: the worst case is someone reaches for the site, can't find the rule, goes back to the book, and has lost more time than if they'd never tried. So the measures that matter are how fast people find a rule, whether they get it right, how often they give up, and whether they'd pick the site over the book next time. The layout and navigation shown here are the redesign. Next is testing it with players at the table.
 
 ## What I'd do differently
 
