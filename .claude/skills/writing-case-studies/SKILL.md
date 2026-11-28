@@ -15,8 +15,8 @@ first draft.
 
 So the job of a case study is not to prove Jon knows the standard process.
 Reviewers already know it. The job is to show **how Jon thinks and decides when
-the conditions are bad**: what was broken, what box Jon was in, what Jon chose,
-what was given up, and what happened. Polish that hides the mess removes the only
+the conditions are bad**: what was broken, what box he was in, what he chose,
+what he gave up, and what happened. Polish that hides the mess removes the only
 thing worth reading.
 
 This sits on top of the repo's existing rules, not beside them:
@@ -57,10 +57,10 @@ answers to these. They are the story; everything else is support.
   chosen, the one rejected, what that cost.
 - **What happened after?** Shipped, partly shipped, killed, unknown. Evidence,
   even if it's only directional.
-- **What would Jon do differently** now, with hindsight, not as a ritual?
+- **What would he do differently** now, with hindsight, not as a ritual?
 
 Where the material doesn't answer one, **ask Jon, one question per message**,
-with a suggested answer Jon can accept with "yes". Don't fill the gap yourself.
+with a suggested answer he can accept with "yes". Don't fill the gap yourself.
 Questions that tend to get at what really happened:
 
 - "What was the 'you're kidding, right?' moment on this one?"
@@ -109,7 +109,7 @@ Your default prose will read as AI, and you won't be able to tell by reading it
 back, because to you it sounds natural. So don't rely on "sounds right". Do this:
 
 1. Before drafting, read `references/voice.md` (hard rules, tone, persona,
-   what Jon does) and `references/exemplars.md` (five passages Jon wrote).
+   what Jon does) and `references/exemplars.md` (five passages he wrote).
 2. After drafting, run the tell check and rewrite every hit:
    `python3 .claude/skills/writing-case-studies/scripts/check_tells.py <draft>`
    It reads `references/banned.txt`. A hit is a reason to rewrite the

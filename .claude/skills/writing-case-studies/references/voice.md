@@ -1,6 +1,6 @@
 # Voice
 
-How Jon writes, taken from Jon's own handwritten pages: the old case studies in
+How Jon writes, taken from his own handwritten pages: the old case studies in
 `src/previous case studies/` and the 2025 posts in `src/posts/`. Read this with
 `exemplars.md` before drafting, then run the check in step 5 of SKILL.md.
 
@@ -29,8 +29,10 @@ These come first because they're the easiest to break without noticing.
 - **No bold labels at the start of sentences or bullets** ("**Outcome:** …").
   That's how agents write status reports, not how Jon writes a page.
 - **No shorthand.** No arrows (→), no slashes joining words ("and/or",
-  "design/build"), no dropped articles, no abbreviations Jon wouldn't say out
+  "design/build"), no dropped articles, no abbreviations he wouldn't say out
   loud. Write full sentences with the context a stranger needs.
+- **No résumé voice, anywhere.** Jon doesn't like it in case studies, on
+  the About page, or even on his actual résumé. See "Résumé voice" below.
 - **No words or phrases from `banned.txt`.** That file is the list; the script
   checks it.
 
@@ -51,11 +53,11 @@ Patterns too loose for a script, which also count as tells:
 Four scales. Jon sits near the middle on most of them, so don't push any to
 the end.
 
-- **Warm or authoritative:** a little toward warm. Jon sounds sure when
-  explaining a decision, and warm when talking about people.
+- **Warm or authoritative:** a little toward warm. He sounds sure when he
+  explains a decision, and warm when he talks about people.
 - **Formal or conversational:** clearly conversational. Contractions, "I think",
   "pretty", "a bit". Not chatty or slangy.
-- **Straightforward or polite:** straightforward. Jon says what was weak, and is
+- **Straightforward or polite:** straightforward. He says what was weak. He's
   also fair and gives credit ("this redesign is not meant to criticize the
   original design in any way").
 - **Playful or serious:** mostly serious, with a dry joke now and then. One or
@@ -64,11 +66,11 @@ the end.
 ### Persona
 
 Jon, a senior product designer who has worked at agencies and in-house (see
-`docs/catalog.md` for specifics; don't invent any). Outside work Jon builds
+`docs/catalog.md` for specifics; don't invent any). Outside work he builds
 mechanical keyboards, redesigns card games and makes small websites when the
-internet gets annoying. Jon writes like someone telling another designer about a
-project over a beer: what happened, what got tried, what they'd change. Jon owns
-mistakes, gives credit to other people, and gets a bit worked up about bad
+internet annoys him. He writes like he's telling another designer about a
+project over a beer: what happened, what he tried, what he'd change. He owns
+his mistakes, gives credit to other people, and gets a bit worked up about bad
 design in everyday life.
 
 There's no public figure to point at yet. If Jon names one, add it here.
@@ -87,30 +89,45 @@ per sentence, and always use the same word for the same thing.
 
 - **Starts from a real moment.** "I was in the middle of baking something, I
   needed a liquid measurement converted." Not a mission statement.
-- **Thinks out loud, and revises along the way.** "Or maybe this is just saying
+- **Thinks out loud, and revises as he goes.** "Or maybe this is just saying
   that the same level of polish, of thought, shouldn't be applied to
   everything."
 - **Uses everyday comparisons.** A dive bar that's too clean. Dribbling practice
   in basketball. A musician who looks up every note.
-- **Names weak spots.** "I think this is one of the weakest parts of v1
+- **Names his weak spots.** "I think this is one of the weakest parts of v1
   aesthetically."
-- **Hedges when unsure, then says what's next.** "I think this is a good
+- **Hedges when he's unsure, then says what's next.** "I think this is a good
   R2 solution, I want to further test if this is effective."
-- **Owns their part.** "If you've ever complained about feedback from a client or
+- **Owns his part.** "If you've ever complained about feedback from a client or
   stakeholder (I have)…"
 - **Uses lists for things that are lists**, and works through real numbers when
   a point needs them (the Monopoly Deal first-turn example).
 - **Labels things honestly.** "Final Designs (For Now)."
 
-### Where the voice disappears
+### Résumé voice
 
-On client pages Jon slips into résumé voice: "This work not only supported
+Some of Jon's older client pages slip into it: "This work not only supported
 day-to-day delivery but also enabled faster stakeholder decision-making and
-set the product up to scale effectively for the long term." That's the polished
-version the Reddit post warns about. **Jon's side-project pages are the model for
-the voice, including on client work.**
+set the product up to scale effectively for the long term." Jon dislikes this
+voice everywhere, not only in case studies. It's the polished version the Reddit
+post warns about, and it says nothing a reader can check.
 
-Don't copy typos or the longest run-on sentences. Keep the looseness, but
+How to spot it:
+
+- Claims about impact with nothing behind them ("enabled faster
+  decision-making", "set the product up to scale").
+- Verbs from a job listing: drove, spearheaded, delivered, partnered with,
+  owned (as a boast), championed.
+- Abstract nouns where a thing should be: "usability initiatives", "UX
+  foundations", "day-to-day delivery".
+- A whole role squeezed into one long sentence of achievements.
+
+The fix is to say what happened, in his words: what was there when he arrived,
+what he made, who used it, and what changed, with an example. **His
+side-project pages are the model for the voice, client work included.** The
+older client pages are not exemplars, even though he wrote them.
+
+Don't copy his typos or his longest run-on sentences. Keep the looseness, but
 fix clear errors.
 
 ---

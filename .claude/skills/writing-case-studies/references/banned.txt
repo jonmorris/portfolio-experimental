@@ -80,3 +80,21 @@ here'?s the (thing|kicker|catch|twist)
 \bexciting opportunit
 \bintuitive\b
 \bat scale\b|\bto scale effectively\b
+
+# Résumé voice (Jon dislikes it everywhere)
+\bspearhead
+\bchampion(ed|ing)\b
+\bdr(ove|ive|iving|iven)\b  # "drove adoption"; fine for literal driving
+\bpartner(ed|ing) with\b
+\benabl(e|ed|es|ing)\b  # "enabled faster decision-making"
+\bset (the product|it|us|them) up (to|for)\b
+\bcross[- ]functional\b
+\bend[- ]to[- ]end\b
+\bbest[- ](in[- ]class|practices?)\b
+\bresults[- ]driven\b
+\bvalue[- ]add\b
+\binitiatives?\b
+\bfoundations?\b  # "UX foundations"
+\bdeliverables?\b
+\bday[- ]to[- ]day delivery\b
+\bproven track record\b

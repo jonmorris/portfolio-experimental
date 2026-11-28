@@ -4,7 +4,7 @@ Five passages Jon wrote by hand. They were picked to differ from each other as
 much as possible, in form (story, decision, list, argument, aside), topic and
 where they appeared. What they share is the voice, and that's the only part to
 copy. Don't reuse their phrases, topics or structure. Spelling is fixed; the
-words are otherwise as Jon wrote them.
+words are otherwise as he wrote them.
 
 Sources: `src/previous case studies/the-pamphlet.php`, `monopoly-deal.php`, and
 `src/posts/2025-*.md`.
@@ -64,7 +64,7 @@ From the post "Bad Design Should Exist".
 > place trying to take on the aura of a dive bar, but it's failing. It's not bad
 > enough.
 
-## 5. Owning their part, talking straight to the reader
+## 5. Owning his part, talking straight to the reader
 
 From the post "Everyone is a Designer".
 
@@ -78,6 +78,6 @@ From the post "Everyone is a Designer".
 
 ## Adding exemplars later
 
-When Jon writes a new page they're happy with, a passage from it can replace one
+When Jon writes a new page he's happy with, a passage from it can replace one
 here. Keep the set varied: if two samples share a phrase, a topic or a shape,
 the model will take that as part of the voice.
