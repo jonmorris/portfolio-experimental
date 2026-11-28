@@ -17,11 +17,11 @@ order: 0
   <figcaption>Indonesia's rulebook on a desktop. The outline tracks where you are, and previous and next name the sections either side.</figcaption>
 </figure>
 
-A rulebook has two jobs. Before the game it teaches you, front to back. During the game it has to answer one question fast, and that's the job it's bad at. I designed [Cardboard Appendix](https://www.cardboardappendix.com) for the second one. That meant designing for a moment when attention belongs to the game, for trust, because one wrong word breaks it, and for scale, across rulebooks that are all laid out differently. Whether players reach for it before the book is still the open question.
+A rulebook has two jobs. Before the game it teaches you, front to back. During the game it has to answer one question fast, and that's the job it's bad at. I designed [Cardboard Appendix](https://www.cardboardappendix.com) for the second one. That meant designing for a moment when attention belongs to the game, for trust, because one wrong word breaks it, and for scale, across rulebooks that are all laid out differently.
 
 ## My role
 
-It started in 2017 as teaching notes for my game group and became a proper site in 2023. I built the first versions by hand, a PHP site with every rulebook retyped. Today I direct the design and an AI coding agent builds it and runs the text extraction.
+I own all of it: the product direction, the interaction design and information architecture, the agreements with publishers, and the process that gets each rulebook onto the site. It started in 2017 as teaching notes for my game group and became a proper site in 2023. I built the first versions by hand, a PHP site with every rulebook retyped. Now an AI coding agent builds to my direction and runs the text extraction.
 
 ## The problem
 
@@ -29,7 +29,7 @@ Learning a game and looking up a rule are different kinds of reading. Learning i
 
 Printed rulebooks are built for learning, and at the table they fail in specific ways. There's one copy. Some games split the rules across several books, so first you work out which one. A PDF helps if it's searchable, but some are pictures of pages, and on a phone you're pinching and scrolling sideways.
 
-The site's competition is the book already on the table. If someone tries the site, can't find the rule and goes back to the book, they've lost more time than if they'd never tried. Being faster on average isn't enough. It has to work every time.
+The site's competition is the book already on the table. If someone tries the site, can't find the rule and goes back to the book, they've lost more time than if they'd never tried. So my working assumption is that being faster on average isn't enough. It has to be reliable, or people won't reach for it twice.
 
 ## Designing for a moment
 
@@ -59,7 +59,7 @@ Testing changed three details. Search now opens at the matching section instead 
 
 ## Designing for trust
 
-A neatly presented wrong rule is worse than an awkward right one. One wrong word changes a ruling, and after one error nobody trusts the site.
+A neatly presented wrong rule is worse than an awkward right one. One wrong word changes a ruling, and I'd expect a single wrong answer to cost more trust than any feature can win back.
 
 That starts with the publishers. Every game is on the site with permission from its publisher or designer. Most said yes on the condition that the official rules are never behind a paywall, which suits me.
 
@@ -84,7 +84,12 @@ Every publisher lays rules out differently: inline icons, asides, diagrams, odd 
   <figcaption>The earlier version. Each game had a long list of documents I'd have had to write myself. The current site starts from the official rules.</figcaption>
 </figure>
 
-I launched with one game, plain text in one column in the printed order, to find out whether anyone wanted rules on a website before building that system. It's the current work, and I haven't solved it.
+I launched with one game, plain text in one column in the printed order, to find out whether anyone wanted rules on a website before building that system. It's the current work. So far side notes, tables and figures are shared blocks: the same side-note component carries an aside in Arcs and in High Frontier 4 All, and figures come in a few sizes depending on what they show. Wide tables are where it still falls short on a phone.
+
+<figure class="cs-figure cs-figure--wide">
+  <img src="/assets/cardboard-appendix/ca-components.png" alt="Three phone screenshots side by side: a shaded side note in the Arcs rulebook, a four-column table in the Pax Renaissance rulebook that runs off the right edge, and a card illustration in the High Frontier 4 All appendix">
+  <figcaption>Three rulebooks on a phone, one set of components: a side note in Arcs, a table in Pax Renaissance and a card figure in High Frontier 4 All. The table shows what's unsolved: it doesn't fit the screen.</figcaption>
+</figure>
 
 There are thousands of new games a year. Covering even a small share of them would take far more capacity than one person has, which is why the extraction work matters even before it pays off.
 
