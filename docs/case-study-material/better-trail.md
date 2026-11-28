@@ -272,3 +272,5 @@ Not found: anything showing the pros/cons treatment, the rating system change, o
 ## Story decisions (Jon, 2026-11-28)
 
 Keep: inform before selling; showing the testing; activity over content type; launch nav sized to content with a planned future nav; the review page breaking from the gear guide; what I'd do differently; the content component system as support for designing for scale. Themes: earning trust on a site paid by its links; structure for a library that didn't exist yet; a guide and a review do different jobs. Central question: how do you design a commercially sustainable product whose value depends on readers trusting that its commercial interests aren't shaping its recommendations? Outcome framed as durability (the design and affiliate approach lasted), not as proof of usability or revenue. Live site https://bettertrail.com/ was not reachable from the session to re-check.
+
+**How the founders agreed (Jon, 2026-11-28):** Jon had established the project's guiding principles and goals at the start, and used them to justify the affiliate-link positioning.
