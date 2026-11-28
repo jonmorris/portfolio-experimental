@@ -305,3 +305,5 @@ These three are "the things that a website offers that a rulebook can't".
 **Redesign status (Jon, 2026-11-28):** the layout and navigation redesign has shipped; the live site is the redesigned version.
 
 **Admin (Jon, 2026-11-28):** don't mention or show the content admin in the case study. This replaces the 2026-11-27 hero decision to show the admin back end as the first body image.
+
+**Structure (Jon, 2026-11-28):** rebuilt around three themes from a review Jon shared: designing for a moment (learning vs lookup, interrupted attention, cost of a failed lookup), designing for trust (permission, exact text, automation risk), designing for scale (one experience across different rulebooks, coverage). Constraints section folded into the themes. Status page and admin not discussed.
