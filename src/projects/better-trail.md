@@ -35,24 +35,26 @@ There was no formal user research. The trust argument came from competitive rese
 The business runs on affiliate links, so the obvious layout puts a buy button on every product. I suggested holding the main affiliate links until after each product's summary and ratings, so readers get the verdict before anyone tries to sell them anything. The product name at the top is a quiet link to where you can buy it: easy to find when you're ready, but it doesn't read as an ad. At the start of the project I'd set out our guiding principles and goals, and trust was at the centre of them: it was the site's real asset, and revenue would follow if the site lived up to the founders' testing. When it came to placing the links, I used those principles to make the case. The founders were open to it and we worked it out together. The likely cost is some clicks from people who'd have bought on sight.
 
 <figure class="cs-figure">
-  <img src="/assets/better-trail/better-trail-product-card-design.png" alt="Two gear guide product cards for the Patagonia Powder Town 3-in-1 ski jacket, collapsed and expanded: an underlined product name and price, a photo with a 3.9 rating, a one-paragraph verdict, and ratings for weather protection, warmth, comfort, breathability, durability and sustainability">
-  <figcaption>A gear guide product card. On the card the verdict and ratings come first and the product name is the only link. The main buy links sit further down, after the summary and ratings.</figcaption>
+  <img src="/assets/better-trail/live-guide-product-card.jpg" alt="A product card in Better Trail's ski jacket guide for the Patagonia Storm Shift: the product name and price as a link at the top, a short verdict, a 4.8 score and six rating bars, specs, pros and cons, and only then two orange shop buttons">
+  <figcaption>A product card on the live site today: verdict, ratings, specs, and pros and cons come first, and the shop buttons come last. The product name at the top is the quiet link.</figcaption>
 </figure>
+
+The site has moved on since we handed it off, and the rule has loosened in places. The superlatives near the top of a guide now carry small shop links, the comparison table puts its buttons above the specs, and reviews have a sticky shop bar. Inside each product card and each review's summary, the verdict still comes first.
 
 ### Showing the testing
 
 The other half was making the testing visible. I proposed Our Ratings Explained, a section on how products are tested and what each score means, along with a "how we test" overview. I pushed for pros and cons written like advice from a friend instead of spec-sheet language, and worked on how each product's ratings are shown.
 
 <figure class="cs-figure">
-  <img src="/assets/better-trail/better-trail-ratings-explained.png" alt="The Our Ratings Explained section of a gear guide">
-  <figcaption>Our Ratings Explained: how products are tested and what each score means.</figcaption>
+  <img src="/assets/better-trail/live-ratings-explained.jpg" alt="The Our Ratings Explained section of Better Trail's ski jacket guide: how the overall score is formed, then what Weather Protection means and what a 4 to 5 score looks like">
+  <figcaption>Our Ratings Explained on the live site: what goes into the overall score, and what each rating means in practice.</figcaption>
 </figure>
 
 ## Structure for a library that didn't exist yet
 
 The founders' first instinct was to organise by content type: all the reviews in one place, all the guides in another. I suggested organising by activity instead. It tells a new visitor what Better Trail covers, and people arrive thinking about hiking or skiing, not about whether they want a gear guide or a review.
 
-At launch there wouldn't be much content, so a full activity navigation would have been mostly empty. We launched with a simpler navigation and planned the path to a deeper one, split by activity, for when the library grows.
+At launch there wouldn't be much content, so a full activity navigation would have been mostly empty. We launched with a simpler navigation and planned the path to a deeper one, split by activity, for when the library grows. The site has since grown its own way: today's desktop menu groups gear into Snow, Dirt, Apparel and Feet, part activity and part product type.
 
 <figure class="cs-figure">
   <img src="/assets/better-trail/better-trail-nav-comparison.png" alt="Better Trail's launch navigation beside the planned future navigation">
@@ -72,14 +74,17 @@ A gear guide helps you explore: it ranks and compares every product in a categor
 
 We tried a few layouts and landed on something close to a shopping product page: photos and details side by side, with the buy buttons where people already expect them on a product page. Better Trail shoots its own photography in the field, and my working assumption was that someone reading a single review is usually close to buying.
 
-<figure class="cs-figure cs-figure--wide">
-  <img src="/assets/better-trail/better-trail-individual-review.png" alt="The individual product review template">
-  <figcaption>The review template, closer to a product page than to the gear guide.</figcaption>
+<figure class="cs-figure cs-figure--two-up">
+  <div class="cs-figure__pair">
+    <img src="/assets/better-trail/live-gear-guide.jpg" alt="The top of Better Trail's Best Ski Jackets guide: a wide skiing photo, breadcrumb, title, three authors with an update date, an affiliate disclosure and a table of contents">
+    <img src="/assets/better-trail/live-product-review.jpg" alt="The top of Better Trail's Patagonia Storm Shift review: a photo gallery on the left and, on the right, the title, authors, disclosure, Our Take with a 4.8 score and badges, the verdict and rating bars">
+  </div>
+  <figcaption>A gear guide and a review on the live site. The guide opens like an article. The review opens like a product page, photos on one side and the verdict on the other.</figcaption>
 </figure>
 
 ## Where it stands
 
-The site still runs and still looks very close to what we handed off, and the founders kept the affiliate placement. That shows the design lasted. It doesn't show it worked for readers or for revenue: the client reported positive feedback from readers, but I never saw figures, and I left the agency soon after.
+The site still runs, and the core of the gear guide is what we handed off: the card order, Our Ratings Explained, the rating bars and the plain-language pros and cons. Other parts have changed, as sites do. That shows the design lasted. It doesn't show it worked for readers or for revenue: the client reported positive feedback from readers, but I never saw figures, and I left the agency soon after.
 
 ## What I'd do differently
 
