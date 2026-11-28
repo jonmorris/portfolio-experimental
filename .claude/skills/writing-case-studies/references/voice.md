@@ -151,10 +151,27 @@ What they have in common:
 - Short, five or six words. The project name is shown separately, so the
   title doesn't repeat it.
 
-What fails: ad copy ("Rulebooks you can actually look things up in"), "Bringing
-X into the digital age", "Revolutionizing X", "Enabling X with AI", a
-result-first headline when there's no real number, and anything that tries to
-fit the whole thesis in. Offer Jon a few options in this style and let him pick.
+Twenty titles from well-regarded portfolios (`docs/research/case-study-titles.md`)
+back this up, and add a few things:
+
+- The site shows the project name above the title, so the title is the
+  headline on a two-part card. It doesn't need the name.
+- Strong headlines are one of three kinds. Pick the one the project can
+  honestly support:
+  - **A real result**, only with a real number: "Cutting MVP timelines from
+    six weeks to two".
+  - **The work, verb first**, naming what was hard: "Shipping a full AI
+    product as a team of one".
+  - **What it is, as a point of view**: "A more caring computer". Jon's two
+    favourites are closest to this kind.
+- Plain and declarative. No puns, no cleverness for its own sake.
+
+What fails: ad copy ("Rulebooks you can actually look things up in"), jokey
+lines that need the case study to make sense, generic process labels
+("Redesigning the mobile app"), "Bringing X into the digital age",
+"Revolutionizing X", "Enabling X with AI", a result-first headline when there's
+no real number, and anything that tries to fit the whole thesis in. Offer Jon a
+few options, at least one of each kind that fits, and let him pick.
 
 ### Work case studies
 
