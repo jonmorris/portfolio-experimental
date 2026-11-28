@@ -267,3 +267,10 @@ Evidence CS lists as not captured yet (`[ ]`): phone-and-desktop hero (§1); a r
 - All the sibling documents are also in the sidebar, alongside the table of contents.
 - Several routes on purpose: some people will go back to the overview, some to the global nav, so each is left as an outlet "so that they don't fail to find what they're looking for". The ideal is easy-to-find sibling links that need no backtracking.
 - Still open for Jon: now that there are other ways in (the table of contents, the sidebar), does the primary nav still need the game's documents, or could it go back to being only about the site as a whole?
+
+**A content component system for rulebooks that are each a snowflake.**
+- The aim is no one-off styling for a single game, and a universal component system. Jon is still exploring this; it isn't solved.
+- For now nearly everything goes in line: one column, in the order it falls in the rulebook.
+- That was deliberate. The minimum requirement, which was hit, was "rulebook text live": one column, in order, so the concept of a rulebook as a website could be tested, then built in public.
+- The question it's meant to answer: where is the spillover point where people reach for the website instead of the rulebook? Can it be found?
+- The risk Jon cares about most: someone reaches for the site, fails to find what they need, goes back to the rulebook, and has now lost even more time. "Is this a viable tool?" is still open.
