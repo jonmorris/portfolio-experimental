@@ -71,23 +71,57 @@ Questions that tend to get at what really happened:
 
 That last one usually points straight at what belongs in.
 
-### 3. Draft to the template
+### 3. Read the writing guide
 
-Follow the spine in `docs/case-study-template.md`. The hurricane mostly lands in
-three places:
+Read `docs/research/case-study-writing-guide.md` in full before every draft.
+It's the research on how strong case studies are structured and written, and on
+writing well in general (McPhee, Zinsser, Graham, Saunders, Pinker). Structure
+comes from `docs/case-study-template.md`; the guide is how to write inside it.
 
-- **Opening:** the problem, what shipped, what changed, and one line of the
-  mess ("with no specs and two sprints before engineering handoff…").
-- **Constraints:** the box, plainly. A paragraph, not a process diagram.
-- **Design decisions:** each hard call with what was rejected, what was lost and
-  the constraint that forced it. This is the bulk of the page.
+The first Cardboard Appendix draft failed in exactly the ways the guide warns
+about. It transcribed Jon's interview answers instead of choosing from them,
+filled the template section by section so facts repeated, and gave minor
+details the same weight as the decisions. The next two steps exist to stop
+that.
+
+### 4. Decide the story before drafting
+
+Write this down (for yourself) before any prose. If you can't, you're not ready
+to draft.
+
+- **One sentence:** what this case study is about, as you'd say it to a
+  non-designer.
+- **Two or three decisions** that carry it. Each needs the situation, the
+  options, the choice and why, and what it cost. Prefer one about scope (what
+  wasn't designed), one about a sacrifice, and one where the brief or Jon's own
+  first idea turned out wrong.
+- **The cut list.** Everything true in the material that won't go in, and why.
+  Most of the material should be on it. McPhee: writing is selection.
+- **Where each fact lives.** Every fact appears once, in the section where it
+  does the most work. Decide that now, not while drafting.
+
+### 5. Draft, then edit hard
+
+Draft fast to the template, following the guide's rules: open on the situation
+with a concrete fact, no preamble; process only where it changed a decision;
+each decision told as a chain of reasoning with its trade-off; numbers pulled
+out of paragraphs; headings as short takeaways, not generic labels.
+
+Length: aim for about 600 to 1,000 words. The guide's sources range from a few
+hundred (Meta, Taylor) to about 2,000 (Simon Pan); the top block carries the
+skimmer, the body earns its length with reasoning, never with description.
+
+Then run the guide's editing checklist (section 5) on the draft, all of it,
+including cutting a further third and checking nothing was lost. The two
+checks that matter most here: mark every fact that appears twice and keep the
+better one, and ask of every paragraph whether the reader would miss it.
 
 Show what was actually made, rough work included: whiteboard photos, a quick
 wireframe, a spreadsheet, a Slack-thread decision. A messy original with an
 honest caption beats a version redrawn for the portfolio. If an image was
 recreated after the fact, the caption says so.
 
-### 4. Check it against the honesty rules
+### 6. Check it against the honesty rules
 
 - **Nothing invented.** No metrics, quotes, research, personas or sketches that
   didn't exist. Unknowns stay as `[[placeholder]]` for Jon, never guesses.
@@ -103,7 +137,7 @@ recreated after the fact, the caption says so.
   problem, tidy personas, happy ending), find the real constraint and lead
   with it.
 
-### 5. Write it in Jon's voice
+### 7. Check it's in Jon's voice
 
 Your default prose will read as AI, and you won't be able to tell by reading it
 back, because to you it sounds natural. So don't rely on "sounds right". Do this:
