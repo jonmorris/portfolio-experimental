@@ -266,3 +266,9 @@ Not found: anything showing the pros/cons treatment, the rating system change, o
 **Outcome.** "High user retention and positive feedback" came from a **client report**. Jon has no copy or figures: he left Elva soon after and only got brief conversational updates, no analytics access. **Verifiable outcome:** the site still runs and looks very similar to Jon's design years later, and the founders kept the affiliate-placement approach. Don't state retention as a metric.
 
 **What I'd do differently.** Be more rigorous in the design process. Push for more comprehensive user research, and **user testing along the way**: years of e-commerce projects meant approaching it from an e-commerce perspective, when a different kind of site deserved more discovery and exploration. Do more with wireframes and early designs. Jon's own experience in the space partly made up for the research, but he'd have liked more. The deliverable has stood the test of time.
+
+---
+
+## Story decisions (Jon, 2026-11-28)
+
+Keep: inform before selling; showing the testing; activity over content type; launch nav sized to content with a planned future nav; the review page breaking from the gear guide; what I'd do differently; the content component system as support for designing for scale. Themes: earning trust on a site paid by its links; structure for a library that didn't exist yet; a guide and a review do different jobs. Central question: how do you design a commercially sustainable product whose value depends on readers trusting that its commercial interests aren't shaping its recommendations? Outcome framed as durability (the design and affiliate approach lasted), not as proof of usability or revenue. Live site https://bettertrail.com/ was not reachable from the session to re-check.
