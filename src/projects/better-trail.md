@@ -70,7 +70,7 @@ The content needed the same room to grow. Gear guides, reviews and opinion piece
 
 A gear guide helps you explore: it ranks and compares every product in a category, like all the ski jackets. A review helps you judge one product. My first plan was to make the review match the guide, for consistency, and that's where the shared system bent. In practice the two needed to look different, so readers could tell which kind of page they were on and each could be shaped for its job.
 
-We tried a few layouts and landed on something close to a shopping product page: photos and details side by side. Better Trail shoots its own photography in the field, and my working assumption was that someone reading a single review is usually close to buying.
+We tried a few layouts and landed on something close to a shopping product page: photos and details side by side, with the buy buttons where people already expect them on a product page. Better Trail shoots its own photography in the field, and my working assumption was that someone reading a single review is usually close to buying.
 
 <figure class="cs-figure cs-figure--wide">
   <img src="/assets/better-trail/better-trail-individual-review.png" alt="The individual product review template">
