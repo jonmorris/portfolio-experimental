@@ -174,8 +174,22 @@ What fails: ad copy ("Rulebooks you can actually look things up in"), jokey
 lines that need the case study to make sense, generic process labels
 ("Redesigning the mobile app"), "Bringing X into the digital age",
 "Revolutionizing X", "Enabling X with AI", a result-first headline when there's
-no real number, and anything that tries to fit the whole thesis in. Offer Jon a
-few options, at least one of each kind that fits, and let him pick.
+no real number, and anything that tries to fit the whole thesis in.
+
+How to get there. On Cardboard Appendix, nearly every title Claude offered was
+rejected, over four rounds. The causes were guessing before knowing what good
+looked like, defaulting to slogans and wordplay for short copy, and padding
+every set to three with options Claude didn't believe in. So:
+
+1. Before writing any, reread Jon's two favourites, the one he kept, and
+   `docs/research/case-study-titles.md`.
+2. Write a long list privately, 15 or more, then cut hard.
+3. Keep only titles that pass all of these: it would sit next to "A more
+   caring computer" and Jon's favourites without standing out; a person would
+   say it out loud; it makes sense without reading the case study; it has no
+   pun or slogan rhythm.
+4. Show Jon only the ones you'd defend, even if that's one or two. Never pad a
+   set to make it look like a choice.
 
 ### Work case studies
 
