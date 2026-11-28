@@ -42,6 +42,12 @@ For the project's slug, read, in this order:
 If there's no material file, say so and offer to build one first. Writing from
 the old page alone reproduces the polished version this skill exists to avoid.
 
+If the product is live, check the material against it before relying on it.
+Notes go stale: the Cardboard Appendix notes described navigation that a later
+redesign had replaced, and the case study briefly claimed the site did the
+opposite of what it does. When a note and the live product disagree, describe
+the product and ask Jon about the note.
+
 ### 2. Find the hurricane
 
 Before writing a word of the draft, write down (for yourself, or to Jon) the
@@ -84,10 +90,24 @@ filled the template section by section so facts repeated, and gave minor
 details the same weight as the decisions. The next two steps exist to stop
 that.
 
-### 4. Decide the story before drafting
+### 4. Decide the story with Jon, before drafting
 
-Write this down (for yourself) before any prose. If you can't, you're not ready
-to draft.
+Don't pick the points alone. Lay out every point the material could support as
+a numbered list, mark which you'd keep and which you'd cut, and ask Jon which
+he'd keep (one question). On Cardboard Appendix, three drafts went out before
+this step was done with him, and several things that made it in (the content
+admin, the public status page) were ones he didn't want discussed at all.
+
+Organise the body around two or three design challenges, each holding the
+decisions that answer it. Cardboard Appendix ended up as "designing for a
+moment", "designing for trust" and "designing for scale". Don't organise it as
+a chronology, or as one section per feature. Technology, AI included, goes
+inside the challenge it serves (on Cardboard Appendix, extraction belongs to
+trust), never as a section of its own. Internal tools and operational detail
+stay out unless Jon asks for them.
+
+Then write this down (for yourself) before any prose. If you can't, you're not
+ready to draft.
 
 - **One sentence:** what this case study is about, as you'd say it to a
   non-designer.
@@ -108,6 +128,22 @@ open on the situation with a concrete fact, no preamble; process only where it c
 each decision told as a chain of reasoning with its trade-off; numbers pulled
 out of paragraphs; with no metrics, use the honest alternatives in the guide's
 rule 14, never an invented number; headings as short takeaways, not generic labels.
+
+Parts that went wrong on Cardboard Appendix until they were set like this:
+
+- **The top block explains the project:** what it is, the problem, what Jon
+  owned, and the shape of what follows. Not a scene, not a teaser. Keep the
+  open question for the end.
+- **Don't repeat the page's own labels.** The site already shows the project
+  name and "side project", so the summary doesn't say "my own project".
+- **Role leads with what Jon owns** (product direction, interaction design and
+  IA, partner agreements, the publishing process), then who built what. An AI
+  coding agent stays out of the opening.
+- **Results in three parts:** what's shipped, what's been learned, what's
+  still to prove. Name the measures that would show it working. Never defend
+  the lack of data ("it's a personal project, so no analytics").
+- **Mark hypotheses as working assumptions.** "It has to work every time" is a
+  principle, not a finding; say "my working assumption is…".
 
 Length: aim for about 600 to 1,000 words. The guide's sources range from a few
 hundred (Meta, Taylor) to about 2,000 (Simon Pan); the top block carries the
@@ -154,6 +190,36 @@ back, because to you it sounds natural. So don't rely on "sounds right". Do this
    catch (lists of three, punchy closing lines, every constraint turned into a
    win), and against the exemplars: would this paragraph sit next to them
    without standing out?
+
+### 8. Add evidence, then stop rewriting
+
+Once the narrative holds up, more words stop helping and evidence starts. On
+Cardboard Appendix an outside review went from 6.7 to 8.8 out of 10; the last
+gains came from screenshots and a diagram, not copy. In order of value:
+
+1. **The current product,** as the hero.
+2. **The key flow** the case study argues about (there, a lookup on a phone:
+   search, then landing on the section).
+3. **A diagram for any system** the reader would otherwise reconstruct from
+   paragraphs (there, the publishing pipeline).
+4. **Examples across different content,** including what's unsolved (there,
+   three rulebooks through one set of components, with the table that doesn't
+   fit a phone left in on purpose).
+
+If the product is public, capture the screenshots yourself with Playwright:
+desktop at 1440 wide with `deviceScaleFactor: 2`, phones with
+`devices['iPhone 13']`. Wait out animations (a sliding header leaves a blank
+band), check any "you are here" highlight matches what's on screen, and crop
+out fixed bars that aren't the point. Save to `src/assets/<slug>/` and record
+the source URLs in the material file. Draw diagrams as inline SVG using the
+site's colour variables, and check them in dark, light and at phone width.
+
+Never stand in for evidence only Jon has. Testing observations stay as one
+visible `[[placeholder]]` until he gives them.
+
+When Jon has the page reviewed elsewhere, the reviewer may see a cached copy
+of the live page. Give the raw GitHub URL pinned to the merge commit:
+`https://raw.githubusercontent.com/jonmorris/portfolio-experimental/<sha>/src/projects/<slug>.md`.
 
 ## Output
 
