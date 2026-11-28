@@ -260,3 +260,10 @@ Evidence CS lists as not captured yet (`[ ]`): phone-and-desktop hero (§1); a r
 - The real reason he changed course: he had decided on pagination before looking at how it would work, partly because he wanted to build a next/previous feature. "I decided on the mechanism before I actually looked at what would make sense." Coming to terms with that, he realised he was making the experience worse because of a thing he wanted to do. He pulled pagination out completely and made it one page.
 - Next/previous came back later, re-implemented to jump between sections on the one page.
 - Trade-off still open: page weight with many images. He expects to mitigate it.
+
+**Moving between a game's documents (siblings) without backtracking.**
+- The goal: once you're in a game and reading a document at the table, you can move between its documents and between sections in each without the back button or a trip to the game overview.
+- The primary nav updates to the game you're in, focusing the scope there. The global nav was kept simple; the game's nav is added underneath it.
+- All the sibling documents are also in the sidebar, alongside the table of contents.
+- Several routes on purpose: some people will go back to the overview, some to the global nav, so each is left as an outlet "so that they don't fail to find what they're looking for". The ideal is easy-to-find sibling links that need no backtracking.
+- Still open for Jon: now that there are other ways in (the table of contents, the sidebar), does the primary nav still need the game's documents, or could it go back to being only about the site as a whole?
