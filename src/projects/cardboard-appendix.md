@@ -12,7 +12,10 @@ summary: "A free library of official board game rules: searchable, cross-linked 
 order: 0
 ---
 
-<!-- Hero to capture: the current rulebook reading view on a phone and a desktop, side by side. -->
+<figure class="cs-figure cs-figure--wide">
+  <img src="/assets/cardboard-appendix/ca-indonesia-desktop.png" alt="Indonesia's rulebook on Cardboard Appendix at desktop width: an outline of sections on the left with 3. Mergers highlighted, the Mergers rules in the reading column, and previous and next cards on the right naming 2. Bid for Turn Order and 4. Acquisitions">
+  <figcaption>Indonesia's rulebook on a desktop. The outline tracks where you are, and previous and next name the sections either side.</figcaption>
+</figure>
 
 A rulebook has two jobs. Before the game it teaches you, front to back. During the game it has to answer one question fast, and that's the job it's bad at. I designed [Cardboard Appendix](https://www.cardboardappendix.com) for the second one. Making it look like a plain page of text took permission for every game, a publishing system that can't change a word, and dropping a design I liked. Whether players reach for it before the book is what I'm testing next.
 
@@ -42,11 +45,17 @@ I'd paginated because I wanted to build next and previous. I chose the mechanism
 
 ### Landing on the answer, and knowing you're there
 
-A lookup needs two things: getting to the right passage, and trusting you're in the right game and document when you get there. An early spec had a pinned navigation bar plus a previous and next bar at the bottom. On a phone that's two fixed bars eating a short screen. I went with an outline in the sidebar, a section bar that sticks to the top of the page, and a header that slides away as you scroll down. Rules that mention another rule link straight to it.
+A lookup needs two things: getting to the right passage, and trusting you're in the right game and document when you get there. On a phone, a bar sticks to the top of the page naming the game, edition and document, the section you're in, and how far through the rulebook you are. The site header slides away as you scroll to give that bar the room. At the bottom, previous and next name the sections on either side, so you can step through without opening the outline. Rules that mention another rule link straight to it.
 
-Testing changed three details. Search now opens at the matching section instead of the top of the page, it says so when nothing matches, and the section bar names the game and document you're reading.
+Testing changed three details. Search now opens at the matching section instead of the top of the page, it says so when nothing matches, and the top bar names the game and document. Search also looks inside the game you're in first, with every game a tap away.
 
-<!-- Image to capture: a search landing on a section on a phone, with the section bar visible. -->
+<figure class="cs-figure cs-figure--two-up">
+  <div class="cs-figure__pair">
+    <img src="/assets/cardboard-appendix/ca-indonesia-phone-search.png" alt="Search open on a phone over Indonesia's rulebook, with merger typed in, Searching Indonesia shown with an Every game option, and one result: 3. Mergers, under Playing the game">
+    <img src="/assets/cardboard-appendix/ca-indonesia-phone-section.png" alt="The phone after choosing the result: the Mergers section at the top of the screen, a bar above it reading Indonesia, First edition, Rulebook, Playing the game 5 of 10, and previous and next at the bottom naming 2. Bid for Turn Order and 4. Acquisitions">
+  </div>
+  <figcaption>Looking up mergers in Indonesia on a phone. The result opens at the section itself, with the game, edition and document named above it.</figcaption>
+</figure>
 
 ### One publishing system for rulebooks that are all different
 
