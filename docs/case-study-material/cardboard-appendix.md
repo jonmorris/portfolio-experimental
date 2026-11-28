@@ -303,3 +303,5 @@ These three are "the things that a website offers that a rulebook can't".
 **Live site check (2026-11-28):** on a phone the current site has a sticky top bar (game, edition, document, section, position) *and* a fixed previous/next bar at the bottom. The earlier note above about rejecting "two fixed bars" (CS §4) predates the redesign and no longer matches; the case study now describes the live behaviour. Screenshots captured from https://cardboardappendix.com/games/indonesia/rulebook/ : `ca-indonesia-desktop.png`, `ca-indonesia-phone-search.png`, `ca-indonesia-phone-section.png`.
 
 **Redesign status (Jon, 2026-11-28):** the layout and navigation redesign has shipped; the live site is the redesigned version.
+
+**Admin (Jon, 2026-11-28):** don't mention or show the content admin in the case study. This replaces the 2026-11-27 hero decision to show the admin back end as the first body image.
