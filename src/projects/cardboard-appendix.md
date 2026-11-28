@@ -8,7 +8,7 @@ sortYear: 2026
 role: "Founder & Designer"
 link: "https://www.cardboardappendix.com"
 skills: ["Product Strategy", "UX Design", "UI Design", "Information Architecture", "Content Design"]
-summary: "Board game rulebooks rebuilt as websites you can search on your phone. My own project, live in beta with 20 games."
+summary: "A website that puts board game rulebooks on your phone, searchable and linked. Live in beta with 20 games."
 order: 0
 ---
 
