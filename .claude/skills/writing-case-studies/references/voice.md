@@ -134,6 +134,28 @@ fix clear errors.
 
 ## By category
 
+### Titles
+
+Jon's two favourite titles, from his own pages:
+
+- "The perfect 40% keyboard doesn't exist..." (Leviathan Mech)
+- "Exactly the answer you came for" (The Pamphlet)
+
+What they have in common:
+
+- A plain sentence a person would actually say, in Jon's voice. Not a tagline.
+- About the frustration that started the project, or what the reader gets.
+  Not a list of features or a summary of the whole case study.
+- Specific to the domain ("40%"), with a bit of dryness. The Pamphlet one is
+  a dig at SEO recipe sites without naming them.
+- Short, five or six words. The project name is shown separately, so the
+  title doesn't repeat it.
+
+What fails: ad copy ("Rulebooks you can actually look things up in"), "Bringing
+X into the digital age", "Revolutionizing X", "Enabling X with AI", a
+result-first headline when there's no real number, and anything that tries to
+fit the whole thesis in. Offer Jon a few options in this style and let him pick.
+
 ### Work case studies
 
 - Past tense for what happened. Present tense for what's true now.
