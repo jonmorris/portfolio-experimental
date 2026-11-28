@@ -249,3 +249,14 @@ Evidence CS lists as not captured yet (`[ ]`): phone-and-desktop hero (§1); a r
 **Confidentiality.** Nothing needs hiding; everything can be public, including the admin back end.
 
 **Hero (decided 2026-11-27).** A phone-and-desktop pair showing a rulebook page, then the **admin back end as the first image in the body**, to back up the thesis right after the hero.
+
+---
+
+## Design decisions (grill session, 2026-11-28, issue #43)
+
+**One long page per rulebook, not section pages.**
+- At first, before the site had its own search, leaning on the browser's find-in-page made a lot of sense. Even with site search, Jon thinks people looking for a keyword will still naturally use browser search, and one page lets it cover the whole rulebook.
+- Splitting by major section felt arbitrary: some sections are one paragraph, some are 50. In one rulebook he collected all the small end sections onto one page, which arguably broke the logic.
+- The real reason he changed course: he had decided on pagination before looking at how it would work, partly because he wanted to build a next/previous feature. "I decided on the mechanism before I actually looked at what would make sense." Coming to terms with that, he realised he was making the experience worse because of a thing he wanted to do. He pulled pagination out completely and made it one page.
+- Next/previous came back later, re-implemented to jump between sections on the one page.
+- Trade-off still open: page weight with many images. He expects to mitigate it.
