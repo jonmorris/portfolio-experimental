@@ -249,3 +249,51 @@ Evidence CS lists as not captured yet (`[ ]`): phone-and-desktop hero (§1); a r
 **Confidentiality.** Nothing needs hiding; everything can be public, including the admin back end.
 
 **Hero (decided 2026-11-27).** A phone-and-desktop pair showing a rulebook page, then the **admin back end as the first image in the body**, to back up the thesis right after the hero.
+
+---
+
+## Design decisions (grill session, 2026-11-28, issue #43)
+
+**One long page per rulebook, not section pages.**
+- At first, before the site had its own search, leaning on the browser's find-in-page made a lot of sense. Even with site search, Jon thinks people looking for a keyword will still naturally use browser search, and one page lets it cover the whole rulebook.
+- Splitting by major section felt arbitrary: some sections are one paragraph, some are 50. In one rulebook he collected all the small end sections onto one page, which arguably broke the logic.
+- The real reason he changed course: he had decided on pagination before looking at how it would work, partly because he wanted to build a next/previous feature. "I decided on the mechanism before I actually looked at what would make sense." Coming to terms with that, he realised he was making the experience worse because of a thing he wanted to do. He pulled pagination out completely and made it one page.
+- Next/previous came back later, re-implemented to jump between sections on the one page.
+- Trade-off still open: page weight with many images. He expects to mitigate it.
+
+**Moving between a game's documents (siblings) without backtracking.**
+- The goal: once you're in a game and reading a document at the table, you can move between its documents and between sections in each without the back button or a trip to the game overview.
+- The primary nav updates to the game you're in, focusing the scope there. The global nav was kept simple; the game's nav is added underneath it.
+- All the sibling documents are also in the sidebar, alongside the table of contents.
+- Several routes on purpose: some people will go back to the overview, some to the global nav, so each is left as an outlet "so that they don't fail to find what they're looking for". The ideal is easy-to-find sibling links that need no backtracking.
+- Still open for Jon: now that there are other ways in (the table of contents, the sidebar), does the primary nav still need the game's documents, or could it go back to being only about the site as a whole?
+
+**A content component system for rulebooks that are each a snowflake.**
+- The aim is no one-off styling for a single game, and a universal component system. Jon is still exploring this; it isn't solved.
+- For now nearly everything goes in line: one column, in the order it falls in the rulebook.
+- That was deliberate. The minimum requirement, which was hit, was "rulebook text live": one column, in order, so the concept of a rulebook as a website could be tested, then built in public.
+- The question it's meant to answer: where is the spillover point where people reach for the website instead of the rulebook? Can it be found?
+- The risk Jon cares about most: someone reaches for the site, fails to find what they need, goes back to the rulebook, and has now lost even more time. "Is this a viable tool?" is still open.
+
+**What makes it worth reaching for over the PDF (Jon's ranking).**
+1. Search.
+2. Everyone at the table effectively has a copy of every book.
+3. Linked rule references.
+These three are "the things that a website offers that a rulebook can't".
+4. Bookmarks.
+5. Future: the site's own content and tools that don't exist anywhere else (calculators, card references). Once the basics are down, Jon sees these as the real differentiators.
+
+**Hand extraction vs AI extraction (the hardest call).**
+- A worthwhile experiment, because extraction isn't straightforward: text and images accurately and in the right order, plus rules for diagrams, asides and other print-layout features.
+- A human could just do it. They have all the context, and their limits are typing speed and hours in the day. The AI can't just read and understand the nuances; it has to be taught each one.
+- Jon bets the AI will eventually outpace one person's output. For the rulebooks done so far, he may not have reached that point yet. For text-based ones he could have copy-pasted, then gone back through and copy-edited the layout artifacts.
+- The main reason it's been slow: every new rulebook or system iteration teaches the AI a better way, and then the earlier books need rerunning. Each book improved on the last, with errors along the way and redos. It was never one extraction and done.
+- Now: a rerun of every book that has taken multiple days. Jon hopes that afterwards the extraction system is at or close to 1.0, the next rulebook goes smoothly, and the earlier ones are good enough that they never need rerunning.
+
+**Testing and analytics (correction, 2026-11-28).**
+- Jon **has** tested it with players, casually: he's shown it to people and talked to them, and got casual feedback. No formal testing sessions yet. This replaces "no testing with players" anywhere above.
+- Analytics hasn't been a priority, "for a variety of reasons". It's a side project he's building for himself, not a commercial product, so he'll get to it. He's aware everyone will say "you need analytics".
+- He's getting it to a viable state first. He could have tested more formally along the way and chose not to.
+
+**Games live (Jon, 2026-11-28):** 20.
+**Screenshots (Jon, 2026-11-28):** `ca-indonesia.png` and `ca-indonesia-nav.png` show a previous iteration of the site.
