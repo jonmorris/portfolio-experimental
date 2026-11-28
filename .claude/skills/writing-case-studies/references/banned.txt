@@ -1,0 +1,82 @@
+# Banned words, phrases and punctuation for Jon's published writing.
+# One case-insensitive regular expression per line; text after "  #" is a note.
+# scripts/check_tells.py reads this file. A hit is a prompt to rewrite, not an
+# automatic failure: a word like "surface" can be fine as a noun.
+#
+# Written 2026-11-28 by Claude, partly from its own habits as observed in this
+# repo's docs. These change between models, so revisit when the model changes.
+
+# Punctuation and structure
+[—–]  # em or en dash: use a period or comma
+;  # semicolon: Jon never uses them
+→|->  # arrows as shorthand
+^\s*([-*]\s*)?\*\*[^*]{1,40}:\*\*  # bold label lead-in
+\bnot (just|only|merely)\b  # "not just X, but Y"
+\b(it'?s|this is|that'?s|this was|it was|that was) not [^.!?]{1,40}[,.] (it'?s|it was|but)\b  # "it's not X, it's Y"
+here'?s the (thing|kicker|catch|twist)
+^(the result|the upshot|the takeaway|the catch|the lesson)\b[^.]*:  # colon reveal
+
+# Words and phrases Claude overuses
+\bdelv(e|es|ed|ing)\b
+\btapestry
+\blandscape\b  # unless it's a literal landscape
+\blevera?g(e|es|ed|ing)\b
+\brobust
+\bseamless
+\bstreamlin
+\belevat(e|es|ed|ing)\b
+\bempower
+\bunlock
+\bcrucial\b
+\bpivotal\b
+\bnuanced?\b
+\bholistic
+\bload[- ]bearing
+\bsurfac(e|es|ed|ing)\b  # the verb ("surfaced an issue")
+\blean(s|ed|ing)? into\b
+\bnorth star
+\bgame[- ]chang
+\bat (its|the) core\b
+\bfundamental(ly)?\b
+\bgenuine(ly)?\b
+\btruly\b
+\bquietly\b
+\bdeeply\b
+\bworth (noting|mentioning|calling out)
+\bthe real (story|work|problem|question|win)\b
+\bto be honest\b|\bhonestly\b
+\bthoughtful(ly)?\b
+\bcraft(ed|ing|s)?\b
+\bultimately\b
+\bin short\b
+\bat the end of the day\b
+\bmoving forward\b
+\bin order to\b
+\ba testament to\b
+\bplays? an? (key|crucial|vital|central) role\b
+\bserv(e|es|ed|ing) as\b
+\bnavigat(e|es|ed|ing) (the|this|a|complex)\b  # metaphorical navigating
+\becosystem
+\bjourney\b
+\bspace\b  # "in the fintech space"; fine for literal space
+\bsignal(s|ed)?\b  # "a seniority signal"
+
+# Design and business jargon that hides what happened
+\bfriction\b
+\bpain points?\b
+\bstakeholder alignment\b
+\bensur(e|es|ed|ing)\b
+\bshowcas
+\butiliz
+\bfacilitat
+\bmitigat
+\bcadence\b
+\bactionable\b
+\bimpactful\b
+\bkey (insight|takeaway|learning)s?\b
+\blearnings\b
+\bartifacts?\b  # say sketch, wireframe, spreadsheet
+\bdelight(ful|ed)?\b
+\bexciting opportunit
+\bintuitive\b
+\bat scale\b|\bto scale effectively\b

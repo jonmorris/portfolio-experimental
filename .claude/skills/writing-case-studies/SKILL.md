@@ -15,8 +15,8 @@ first draft.
 
 So the job of a case study is not to prove Jon knows the standard process.
 Reviewers already know it. The job is to show **how Jon thinks and decides when
-the conditions are bad**: what was broken, what box he was in, what he chose,
-what he gave up, and what happened. Polish that hides the mess removes the only
+the conditions are bad**: what was broken, what box Jon was in, what Jon chose,
+what was given up, and what happened. Polish that hides the mess removes the only
 thing worth reading.
 
 This sits on top of the repo's existing rules, not beside them:
@@ -57,11 +57,11 @@ answers to these. They are the story; everything else is support.
   chosen, the one rejected, what that cost.
 - **What happened after?** Shipped, partly shipped, killed, unknown. Evidence,
   even if it's only directional.
-- **What would he do differently** now, with hindsight, not as a ritual?
+- **What would Jon do differently** now, with hindsight, not as a ritual?
 
 Where the material doesn't answer one, **ask Jon, one question per message**,
-with a suggested answer he can accept with "yes". Don't fill the gap yourself.
-Questions that tend to unlock the real story:
+with a suggested answer Jon can accept with "yes". Don't fill the gap yourself.
+Questions that tend to get at what really happened:
 
 - "What was the 'you're kidding, right?' moment on this one?"
 - "What did you have to ship before you felt ready?"
@@ -82,9 +82,9 @@ three places:
 - **Design decisions:** each hard call with what was rejected, what was lost and
   the constraint that forced it. This is the bulk of the page.
 
-Show the real artifacts, rough ones included: whiteboard photos, a quick
-wireframe, a spreadsheet, a Slack-thread decision. A messy real artifact with an
-honest caption beats a re-drawn one made for the portfolio. If an image was
+Show what was actually made, rough work included: whiteboard photos, a quick
+wireframe, a spreadsheet, a Slack-thread decision. A messy original with an
+honest caption beats a version redrawn for the portfolio. If an image was
 recreated after the fact, the caption says so.
 
 ### 4. Check it against the honesty rules
@@ -103,13 +103,21 @@ recreated after the fact, the caption says so.
   problem, tidy personas, happy ending), find the real constraint and lead
   with it.
 
-### 5. Voice
+### 5. Write it in Jon's voice
 
-Plain, first person, specific, a bit dry. Short sentences. Concrete nouns
-("the returns spreadsheet the ops team kept by hand") over abstractions
-("streamlined workflows"). No hype words (seamless, delightful, robust,
-empower). Let a frustrating moment be frustrating; don't spin every constraint
-into "an exciting opportunity".
+Your default prose will read as AI, and you won't be able to tell by reading it
+back, because to you it sounds natural. So don't rely on "sounds right". Do this:
+
+1. Before drafting, read `references/voice.md` (hard rules, tone, persona,
+   what Jon does) and `references/exemplars.md` (five passages Jon wrote).
+2. After drafting, run the tell check and rewrite every hit:
+   `python3 .claude/skills/writing-case-studies/scripts/check_tells.py <draft>`
+   It reads `references/banned.txt`. A hit is a reason to rewrite the
+   sentence, not just swap the word for a synonym.
+3. Then reread against the loose patterns in `voice.md` that a script can't
+   catch (lists of three, punchy closing lines, every constraint turned into a
+   win), and against the exemplars: would this paragraph sit next to them
+   without standing out?
 
 ## Output
 

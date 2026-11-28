@@ -107,7 +107,8 @@ Two habits make the project legible over time:
 - **Repeatable writing directions.** A `writing-case-studies` skill
   (`.claude/skills/`) turns the template into a workflow: gather the raw
   material, find the constrained "hurricane" story, ask the owner one question
-  at a time, and check the draft for invented or polished-over detail.
+  at a time, check the draft for invented or polished-over detail, and hold
+  it to a voice guide drawn from the owner's own handwritten pages.
 
 ## 7. Saying no, on the record
 
@@ -146,4 +147,4 @@ was entirely written with AI. Is that good?"*
 | 2026-11-19 | all | Initial draft from repo history and docs |
 | 2026-11-25 | all, 6 | References moved from the decision log to ADRs; module 6 retold |
 | 2026-11-26 | 6 | Added research-led case-study template |
-| 2026-11-28 | 6 | Added the writing-case-studies skill |
+| 2026-11-28 | 6 | Added the writing-case-studies skill, with a voice guide, exemplars and a banned-phrase check |

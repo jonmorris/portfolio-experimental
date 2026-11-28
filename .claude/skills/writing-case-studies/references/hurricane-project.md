@@ -1,7 +1,7 @@
 # "The hurricane project"
 
-A Reddit comment, author unknown, that Jon shared as the inspiration for how his
-case studies should read. Quoted as he pasted it.
+A Reddit comment, author unknown, shared as the inspiration for how Jon's case
+studies should read. Quoted as pasted.
 
 > Honestly.. Don't do them. By that I mean don't do them like everyone else does.
 >
