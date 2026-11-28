@@ -169,6 +169,10 @@ back this up, and add a few things:
     without changing a word", "Rebuilding rulebooks for the middle of the
     game").
 - Plain and declarative. No puns, no cleverness for its own sake.
+- The writing guide's first rule says a title should say what the work did,
+  and that a bare product name wastes the line. Jon prefers point-of-view
+  titles, and his preference wins. The guide's point still holds: never use
+  the bare project name as the title.
 
 What fails: ad copy ("Rulebooks you can actually look things up in"), jokey
 lines that need the case study to make sense, generic process labels

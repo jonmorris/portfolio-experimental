@@ -6,6 +6,9 @@ systems. The structure leads with decisions, not process (ADR-0019), grounded
 in first-party hiring guidance from HubSpot, Atlassian, Meta, Adobe, Intercom,
 Spotify and NN/g, and in Simon Pan's Uber case study as an exemplar. Sources and
 quotes: `docs/research/senior-product-designer-case-studies-verified.md`.
+How to write inside this structure (openings, telling a decision, cutting,
+editing) is in `docs/research/case-study-writing-guide.md`; the
+`writing-case-studies` skill applies both.
 
 Live demos (build the site, then visit):
 
@@ -76,10 +79,12 @@ summary:  "2–3 lines that stand alone — many readers read only this."
 What I learned). Lead with motivation, say it's self-initiated, don't fake
 research or metrics, and link out for depth.
 
-**Length.** The sources don't settle it: Meta argues for a few hundred words on
-the page; Simon Pan's well-regarded case study runs far longer. Keep the page
-tight and put depth in the decisions section. A short-version-plus-full-write-up
-split is an open site-design question, not part of this template.
+**Length.** Aim for about 600 to 1,000 words. The sources range from a few
+hundred (Meta, Bryn Taylor) to about 2,000 (Simon Pan), so the top block has to
+carry a skimmer on its own and the body earns its length with reasoning, never
+with description (`docs/research/case-study-writing-guide.md`, section 1). A
+short-version-plus-full-write-up split is an open site-design question, not
+part of this template.
 
 **Portfolio level.** Three to five case studies online, chosen for the work you
 want next, with one or two ready to present live for 30–45 minutes.
