@@ -1,27 +1,50 @@
 ---
 title: "Exactly the answer you came for"
-name: "The Pamphlet"
+name: "Pamphlet"
 type: side
 year: 2026
 displayYear: "2024-2026"
 sortYear: 2026
 role: "Designer & Developer"
-skills: ["Product Strategy", "UX Design", "UI Design", "Front-End Development", "Content Strategy"]
+skills: ["UX Design", "UI Design", "Content Design", "Front-End Development"]
 link: "https://thepamphlet.info/"
-summary: "It's my attempt to collect useful simple information without ads that you might need to reference, you want or need it to be accurate and reliable"
+summary: "A small site for basic facts that are buried under ads everywhere else, starting with cooking conversions. The answer is at the top of the page, as text."
 order: 1
 ---
 
-## Why I built it
+Before you read on, google "liquid measurement conversions" and see what comes back.
 
-I was in the middle of baking something, I needed a liquid measurement converted. I googled "liquid measurement conversions" and found only despair. There are many many results. I clicked a website, no conversion chart within a scroll, it's an ad farm cooking website with an entire article before the conversion chart. I go back and look at images, find one that looks promising — it's inaccurate. I finished what I was cooking, sat down and started making my own chart.
+I was in the middle of baking and needed a conversion. Google showed me pictures of charts, not text. Every link went to an ad-heavy recipe site with the chart 37 scrolls down, past 50 ads, and one chart I found was wrong. I finished baking, sat down and made my own.
 
-Pamphlet was created to fix the SEO optimized nonsense cluttering up someone's search for basic information.
+<figure class="cs-figure cs-figure--wide">
+  <img src="/assets/the-pamphlet/liquid-hell.png" alt="Google image results for liquid measurement conversions: dozens of different chart images from recipe and printable sites">
+  <figcaption>Liquid hell: what a search for liquid measurement conversions returns.</figcaption>
+</figure>
 
-## What it is
+## What it does
 
-I designed and developed this site to house common information that is somehow difficult to obtain on the modern internet. It's a pretty simple setup for now with only a few content pages. I'm building it organically as I find something else I want to recreate in this form.
+Pamphlet (at thepamphlet.info, the domain that was free) puts the answer at the top of the page, as live text that fits a phone and is accessible. Every fact is checked against official sources.
 
-## Design
+<figure class="cs-figure cs-figure--phone">
+  <img src="/assets/the-pamphlet/liquid-heaven.png" alt="Pamphlet's liquid measurement conversions page on a phone: a table of cups, tablespoons and ounces at the top, then gallons, quarts, pints and cups">
+  <figcaption>Liquid heaven: the same answer on Pamphlet, first thing on the page.</figcaption>
+</figure>
 
-The ethos of this site is "simple, fast, and accurate". So, I wanted the brand to reflect that fact. It gets out of the way, it's clean and sharp, but subdued.
+## Facts, not advice
+
+I tried taking it further, with pages on loans, budgeting and a few other topics. That pulled it from facts toward opinion. How to pay off debt is advice, and advice wasn't the point. So the rule became that a topic has to be fairly settled. A pour-over coffee guide with timings would fit. A budgeting guide wouldn't.
+
+The look follows the same idea: simple, fast and accurate. It gets out of the way, with a charcoal and teal palette in light and dark.
+
+<figure class="cs-figure">
+  <img src="/assets/the-pamphlet/style-guide.png" alt="Pamphlet's style guide in light and dark: charcoal, background, white and teal link colours, the back and info icons, and link styles">
+  <figcaption>The style guide, light and dark.</figcaption>
+</figure>
+
+## Where it stands
+
+Three topics are live. I meant to keep adding facts with the same problem, the ones buried under ads, and it dropped off. I want to get back to it.
+
+## What I learned
+
+Build the thing instead of letting the idea sit. And when the internet is bad at something this simple, fix it.

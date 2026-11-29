@@ -166,3 +166,5 @@ Short names below: **md** = `src/projects/nhl-95-rosters.md`, **ventures** = `ve
   - **Question for Jon:** do the labels match the formulas (for example, is "Tough" really Stick Handle + Agility)? What was each composite for?
 
 **Why this matters for the write-up.** It's a clear before/after of the same data: a fan's sprawling, mixed-scale workbook turned into one filterable, colour-coded, mid-game-friendly view, with new composite ratings for building lines. Side-by-side screenshots of the two would be the strongest visual on the page.
+
+**Page written (2026-11-29):** drafted from the grill answers above with the writing-case-studies skill.

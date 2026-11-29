@@ -144,3 +144,5 @@ Short names below: **md** = `src/projects/the-pamphlet.md`, **php** = `the-pamph
 **Status.** Three topics live. Plans to add more entries with the same problem (fact buried under ads), but it dropped off; Jon wants to get back to it.
 
 **What I learned.** Same as NHL '95: just build the things you want to build; act on the inclination instead of letting the idea sit. And **fix the internet**: ad-farm recipe sites are terrible, so build things that don't do that.
+
+**Page written (2026-11-29):** drafted from the grill answers above with the writing-case-studies skill.

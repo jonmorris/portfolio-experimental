@@ -194,3 +194,5 @@ Short names below: **md** = `src/projects/leviathan-mech.md`, **php** = `splinte
 **Hardest part.** The container-ship wait, and above all **unexpected tariffs mid-run**: about **50% of the cost of goods** on PCBs and cases, after buyers had already paid. I absorbed it rather than charge more; an optional contribution was offered and a few people chipped in.
 
 **What I'd do differently.** Nothing about the board itself; it's exactly what I wanted. Commercially, it uses too much aluminium and brass: heavy (8–10 lb), expensive to make and ship, thin margin on a small run. Next: possibly another run of this version (gauging interest), and a **"Splinter Light"** with the case designer, keeping the same parameters in a much more minimal, travel-friendly case.
+
+**Page rewrite (2026-11-29):** `src/projects/leviathan-mech.md` became `src/projects/splinter.md` (URL `/projects/splinter/`), rewritten around Splinter from the grill answers above; Leviathan Mech appears only as the brand and store.

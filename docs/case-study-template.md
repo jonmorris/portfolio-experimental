@@ -104,6 +104,9 @@ Markdown doesn't treat them as code):
   <figcaption>What it is and why it mattered.</figcaption>
 </figure>
 
+<!-- Phone: a single portrait phone screenshot, capped at 320px wide -->
+<figure class="cs-figure cs-figure--phone"> … </figure>
+
 <!-- Wide: breaks out of the reading column (hero, marquee screenshot) -->
 <figure class="cs-figure cs-figure--wide"> … </figure>
 
