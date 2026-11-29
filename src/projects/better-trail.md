@@ -1,5 +1,5 @@
 ---
-title: "The verdict before the link"
+title: "Building trust in outdoor gear recommendations"
 name: "Better Trail"
 cover: "/assets/better-trail/better-trail-second-hero.png"
 type: work

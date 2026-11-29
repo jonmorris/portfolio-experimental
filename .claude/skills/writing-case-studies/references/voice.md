@@ -136,64 +136,53 @@ fix clear errors.
 
 ### Titles
 
-Jon's two favourite titles, from his own pages:
+Use Jon's established style: a plain description of the design challenge or
+the benefit to the user, understated, never clever. Decided 2026-11-29, after
+point-of-view titles like "The verdict before the link" were rejected for
+needing too much context and for shrinking a project to one decision.
 
-- "The perfect 40% keyboard doesn't exist..." (Leviathan Mech)
-- "Exactly the answer you came for" (The Pamphlet)
+Models, from his existing portfolio at https://jon-morris.com/ :
 
-What they have in common:
+- "A simple, personalized way to shop for bedding sets" (the best of them)
+- "Optimizing complex color selection"
+- "Enabling makeup matching with AI"
+- "Building trust in outdoor gear recommendations" (Better Trail)
+- "A rulebook for everyone at the table" (Cardboard Appendix)
 
-- A plain sentence a person would actually say, in Jon's voice. Not a tagline.
-- About the frustration that started the project, or what the reader gets.
-  Not a list of features or a summary of the whole case study.
-- Specific to the domain ("40%"), with a bit of dryness. The Pamphlet one is
-  a dig at SEO recipe sites without naming them.
-- Short, five or six words. The project name is shown separately, so the
-  title doesn't repeat it.
+The rule:
 
-Twenty titles from well-regarded portfolios (`docs/research/case-study-titles.md`)
-back this up, and add a few things:
+- Describe the design challenge or what it does for the user.
+- Plain language, not design terminology.
+- Specific enough that it couldn't title a hundred other projects.
+- About the whole project, not one interaction or decision inside it.
+- No slogans, metaphors, puns or forced cleverness.
+- No outcome that wasn't measured.
+- The site shows the project name above the title, so the title doesn't
+  repeat it, and the bare project name is never the title.
 
-- The site shows the project name above the title, so the title is the
-  headline on a two-part card. It doesn't need the name.
-- Strong headlines are one of three kinds. Pick the one the project can
-  honestly support:
-  - **A real result**, only with a real number: "Cutting MVP timelines from
-    six weeks to two".
-  - **The work, verb first**, naming what was hard: "Shipping a full AI
-    product as a team of one".
-  - **What it is, as a point of view**: "A more caring computer". Jon's two
-    favourites are closest to this kind, and so is the one he called the
-    strongest so far for Cardboard Appendix: "A rulebook for everyone at the
-    table". He rejected verb-first options for it ("Putting rulebooks online
-    without changing a word", "Rebuilding rulebooks for the middle of the
-    game").
-- Plain and declarative. No puns, no cleverness for its own sake.
-- The writing guide's first rule says a title should say what the work did,
-  and that a bare product name wastes the line. Jon prefers point-of-view
-  titles, and his preference wins. The guide's point still holds: never use
-  the bare project name as the title.
+One exception: a side project can carry a little personality, as in "The
+perfect 40% keyboard doesn't exist...". Client work stays plain.
 
-What fails: ad copy ("Rulebooks you can actually look things up in"), jokey
-lines that need the case study to make sense, generic process labels
-("Redesigning the mobile app"), "Bringing X into the digital age",
-"Revolutionizing X", "Enabling X with AI", a result-first headline when there's
-no real number, and anything that tries to fit the whole thesis in.
+What fails: anything that needs the case study to make sense ("The verdict
+before the link"), ad copy ("Rulebooks you can actually look things up in"),
+slogan rhythm, "Bringing X into the digital age", "Revolutionizing X", a
+result-first headline without a real number, and anything that tries to fit
+the whole thesis in.
 
 How to get there. On Cardboard Appendix, nearly every title Claude offered was
-rejected, over four rounds. The causes were guessing before knowing what good
-looked like, defaulting to slogans and wordplay for short copy, and padding
-every set to three with options Claude didn't believe in. So:
+rejected, over four rounds: it guessed before knowing what good looked like,
+reached for slogans and wordplay, and padded every set to three. So:
 
-1. Before writing any, reread Jon's two favourites, the one he kept, and
-   `docs/research/case-study-titles.md`.
-2. Write a long list privately, 15 or more, then cut hard.
-3. Keep only titles that pass all of these: it would sit next to "A more
-   caring computer" and Jon's favourites without standing out; a person would
-   say it out loud; it makes sense without reading the case study; it has no
-   pun or slogan rhythm.
-4. Show Jon only the ones you'd defend, even if that's one or two. Never pad a
-   set to make it look like a choice.
+1. Before writing any, reread the models above.
+2. Write a long list privately, then cut hard.
+3. Keep only titles that would sit in the list above without standing out,
+   that a person would say out loud, and that make sense without the case
+   study.
+4. Show Jon only the ones you'd defend, even if that's one. Never pad a set.
+
+`docs/research/case-study-titles.md` has twenty titles from other portfolios
+for background; where they're cleverer than the models above, follow the
+models.
 
 ### Work case studies
 
