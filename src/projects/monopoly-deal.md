@@ -2,7 +2,7 @@
 title: "Redesigning Monopoly Deal for readability and accessibility"
 name: "Monopoly Deal"
 type: side
-year: 2026
+year: 2024
 role: "Designer"
 skills: ["Information Design", "Visual Design", "Accessibility", "Playtesting"]
 summary: "An unsolicited redesign of the Monopoly Deal card game: colours you can tell apart, cards you can read across a table, and a look closer to classic Monopoly. Printed and playtested."
