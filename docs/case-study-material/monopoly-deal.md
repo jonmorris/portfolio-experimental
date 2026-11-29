@@ -152,3 +152,5 @@ Short names below: **md** = `src/projects/monopoly-deal.md`, **php** = `monopoly
 **Testing.** v1 was printed and playtested, producing notes for v2. Some v2 changes may have started; it's still in progress.
 
 **What I learned.** Everything can be better. Accessibility and readability don't only exist on the web. Curiosity about how corporately produced games are made: what the process and rigour are, and why obvious, fairly easy-to-fix problems ship. Fixes can be correct for accessibility and usability *and* faithful to the brand.
+
+**Page written (2026-11-29):** drafted from the grill answers above with the writing-case-studies skill.
