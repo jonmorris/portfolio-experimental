@@ -1,0 +1,58 @@
+---
+title: "The perfect 40% keyboard doesn’t exist..."
+name: "Splinter"
+type: side
+year: 2025
+displayYear: "2024-2025"
+sortYear: 2025
+role: "Product Designer"
+skills: ["Product Design", "Industrial Design", "Art Direction", "Project Management", "E-commerce"]
+summary: "A split 40% mechanical keyboard I designed for myself, then produced in a small run for other enthusiasts. About 15 sold."
+order: 0
+---
+
+<figure class="cs-figure cs-figure--wide">
+  <img src="/assets/leviathan-mech/splinter-hero.png" alt="Machined Splinter keyboard cases from the production run, in black, grey, white, cream and purple, laid out on a wooden table">
+  <figcaption>Machined Splinter cases from the production run.</figcaption>
+</figure>
+
+Splinter is a split 40% mechanical keyboard. After years in the hobby and somewhere between 14 and 16 keyboards, I knew exactly what I wanted, and nobody made it. So I designed it. It started as a board for me. Other people in the 40% keyboard community wanted one too, so I ran a small production batch through my own brand, Leviathan Mech, which paid for the design.
+
+## My role
+
+I wrote the design, made every decision and ran the project. A well-known community case designer took my design document as a commission and did the CAD under my art direction, handling tolerances, screw points and how it would be manufactured, and introduced the manufacturer. A PCB designer from the 40% Discord did the circuit board. I sat in the middle of a three-way back-and-forth, where one change kept moving something else, and saw it through to a production run. I also built the Leviathan Mech store and handled the logistics, and later sold a keycap set, DSS White on Black, through it.
+
+## A keyboard nothing on the market offered
+
+I started from the layout and the requirements: a 40%, split in two, with 3u spacebars and columns of navigation keys. Then the look: chunky and industrial, like the boards I kept coming back to. Everything after that refined those.
+
+The electronics stayed simple: wired only, with USB-C to the computer and USB-C between the halves. No Bluetooth and no battery, so parts are easy to find and the ports match at the back.
+
+## Making the typing feel even
+
+How a keyboard feels comes down to how the plate and circuit board are mounted, and I wanted different behaviour in different places.
+
+The navigation columns are top-mounted, with the board screwed straight to the case top. They hold rotary encoders, where flex makes no sense, and they anchor the rest of the board.
+
+The letter keys use a hybrid mount. It's a gasket mount, with rubber on both sides of the plate to damp it and stop rattle, plus leaf-spring cutouts: thin arms in the plate that flex. The whole assembly moves like a suspension instead of sitting on a hard surface.
+
+Two circuit boards with a wired link would have kept the stiff part and the soft part apart, but added complexity. Instead it's one board with thin flexible bridges between the navigation columns and the letters, so the rigid mount doesn't stop the letters flexing. I tested it on prototype boards in 3D-printed cases until the flex felt even across every key, with no dead or hard spots.
+
+There are two plates, for two feels. FR4, the fibreglass circuit boards are made of, is firm enough for leaf springs and soft enough to feel good, and the board maker can make it in the same order. POM flexes on its own, so that plate is solid, with no leaf springs, for a different feel and sound.
+
+## Getting it made, then making it cheaper
+
+It sold as a group buy: buyers pay up front, and the run is made and shipped months later. Twelve machined aluminium and brass boards went out at $550. Partway through, after buyers had paid, unexpected tariffs added about 50% to the cost of the cases and circuit boards. I absorbed it rather than charge anyone more, and offered an optional contribution. A few people chipped in.
+
+For people who didn't want to spend $550, there's a 3D-printed version: about 60 to 80% of the experience for about $50 for the case. The PCB designer adapted it from the machined design. The top prints face down for a clean surface, the mounting points take different screws, and the fit allows for the play between printed parts. Printed cases usually use heat-set screw inserts, and I ruled them out. They're hard to get right, one bad insert means reprinting the case, and it was too much to ask of buyers printing their own from the files and hardware kits. Press-fit magnets replaced them, with the case setting the depth, so it's repeatable for buyers and for me. Getting the magnet type and strength right took a few rounds.
+
+## Where it stands
+
+- About 15 sold: 12 machined, about 3 printed
+- Design costs covered, with a small profit even after the tariffs
+
+That was the goal: cover the costs and end up with a couple of boards for myself.
+
+## What I'd do differently
+
+Nothing about the board. It's exactly what I wanted. As a product, though, it uses too much aluminium and brass: 8 to 10 pounds, expensive to make and ship, and a thin margin on a small run. Next might be another run of this version, if there's interest, and a Splinter Light with the same case designer: the same layout and requirements in a much smaller case that travels well.
