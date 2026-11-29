@@ -95,4 +95,4 @@ The site still runs, and the core of the gear guide is what we handed off: the c
 
 ## What I'd do differently
 
-Push for more research, and test along the way. I came at it from years of e-commerce work, and a review site deserved its own discovery. I'd also spend longer in wireframes and early designs before committing. My own experience with review sites covered some of the gap, but not all of it.
+Push for more research, and test along the way. I came at it from years of e-commerce work, and a review site deserved its own discovery. The two things I'd most want to have tested are the taxonomy, whether people really look for gear by activity, and whether readers could follow the gear guide page, which packs a lot into one page. I'd also spend longer in wireframes and early designs before committing. My own experience with review sites covered some of the gap, but not all of it.
