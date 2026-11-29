@@ -17,11 +17,11 @@ At Timberland, a few of us played NHL '95 on my Sega Genesis, on a small tube TV
 
 ## The spreadsheet
 
-I put the extract into a shared Google Sheet without changing the data, and arranged it for use mid-game: one row per player, team, number and name frozen on the left, a filter on every column, and the ratings colour-coded so strong and weak spots read at a glance. It showed everything, including the stats the game itself hides.
+I put it in a Google Sheet everyone could open, easy to filter and search, with the ratings colour-coded so you could see a player's strengths and weaknesses at a glance. It showed every stat, including the ones the game hides.
 
 <figure class="cs-figure">
   <img src="/assets/nhl-95/nhl-95-spreadsheet.jpg" alt="The shared Google Sheet of NHL '95 player stats: team, number and name frozen on the left, then position, handedness and ratings in colour-coded columns">
-  <figcaption>The shared sheet: the game's own data, one row per player, colour-coded.</figcaption>
+  <figcaption>The shared sheet.</figcaption>
 </figure>
 
 We used it mid-game to make substitutions and to build lines the way real coaches do, like putting a left-handed shooter on the right wing, and moving better players onto the one line we actually played. It made the game feel like managing a team instead of playing the default lines.
