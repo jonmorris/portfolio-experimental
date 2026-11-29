@@ -10,16 +10,16 @@ A design portfolio and blog: projects in one filterable feed, plus Markdown blog
 One piece of work, done for a client or for yourself, with its own detail page and a **Card** in the **Feed**.
 _Avoid_: Portfolio item, piece
 
-**Work project**:
-A **Project** done for a client or employer (`type: work`).
-_Avoid_: Client project, professional project
+**Case-study project**:
+A **Project** written up in full with the **Case-study template** (`type: case-study`), labelled "case study" on its **Card** and page. Client work and self-initiated work can both be one; Cardboard Appendix is. See ADR-0020.
+_Avoid_: Work project (the type no longer says who the work was for)
 
 **Side project**:
-A **Project** done on your own initiative (`type: side`).
+A **Project** with a lighter page (`type: side`), labelled "side project".
 _Avoid_: Personal project
 
 **Feed**:
-The single list of every **Project** on `/projects/`, filterable by **Work project** or **Side project**.
+The single list of every **Project** on `/projects/`, filterable by **Case-study project** or **Side project**.
 _Avoid_: Gallery, grid, archive
 
 **Card**:
@@ -45,8 +45,7 @@ Up to five capabilities a **Project** demonstrates.
 _Avoid_: Tech, stack, tags
 
 **Case study**:
-The written account on a **Project**'s detail page, following the one **Case-study template**. **Work projects** and **Side projects** both have one.
-_Avoid_: Using "case study" to mean a **Work project**
+The written account on a **Project**'s detail page, following the one **Case-study template**. **Case-study projects** use all of it; **Side projects** switch blocks off.
 
 **Case-study template**:
 The single modular structure every **Case study** follows; **Side projects** switch some blocks off.

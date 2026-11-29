@@ -152,3 +152,4 @@ was entirely written with AI. Is that good?"*
 | 2026-11-28 | 6 | First case study drafted with the skill: Cardboard Appendix |
 | 2026-11-28 | 6 | Skill rebuilt on a writing-craft research brief; Cardboard Appendix rewritten with it |
 | 2026-11-28 | 6 | Skill updated with lessons from five review rounds on Cardboard Appendix |
+| 2026-11-29 | 4 | Project type now marks depth (case study / side project), not client vs own (ADR-0020) |

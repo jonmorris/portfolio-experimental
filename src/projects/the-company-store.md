@@ -1,7 +1,7 @@
 ---
 title: "Personalized Bedding, Made Easy"
 name: "The Company Store"
-type: work
+type: case-study
 role: "Lead UX Designer"
 client: "The Company Store"
 skills: ["UX Design", "User Research", "Wireframing", "Prototyping"]

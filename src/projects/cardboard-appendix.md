@@ -1,7 +1,7 @@
 ---
 title: "A rulebook for everyone at the table"
 name: "Cardboard Appendix"
-type: side
+type: case-study
 year: 2026
 displayYear: "2023-2026"
 sortYear: 2026

@@ -6,7 +6,7 @@ layout: layouts/base.njk
     <a href="/projects/" class="back-link">&larr; all projects</a>
 
     <header class="cs-header">
-      <span class="tag tag--{{ type }}">{{ "work" if type == "work" else "side project" }}</span>
+      <span class="tag tag--{{ type }}">{{ "case study" if type == "case-study" else "side project" }}</span>
       {% if name %}<p class="cs-name">{{ name }}</p>{% endif %}
       <h1 class="cs-title">{{ title }}</h1>
       {% if summary %}<p class="cs-summary">{{ summary }}</p>{% endif %}

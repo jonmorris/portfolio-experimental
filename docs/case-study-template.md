@@ -29,7 +29,7 @@ Better Trail is the one that already follows this template.)
 title:    "Outcome-focused headline, not the project name"
 name:     "Project / Client Name"
 cover:    "/assets/<slug>/cover.png"   # card + hero image
-type:     work            # work | side
+type:     case-study      # case-study | side
 year:     2025
 role:     "Senior UX Designer"
 client:   "Acme"          # work only
