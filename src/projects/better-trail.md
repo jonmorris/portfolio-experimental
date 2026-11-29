@@ -74,6 +74,13 @@ A gear guide helps you explore: it ranks and compares every product in a categor
 
 We tried a few layouts and landed on something close to a shopping product page: photos and details side by side, with the buy buttons where people already expect them on a product page. Better Trail shoots its own photography in the field, and my working assumption was that someone reading a single review is usually close to buying.
 
+What stayed shared were the pieces. The rating bars, the pros and cons and the comparison table look the same in a guide and in a review, so they read the same wherever they appear. The page around them is what changed.
+
+<figure class="cs-figure">
+  <img src="/assets/better-trail/live-review-ratings.jpg" alt="Part of Better Trail's Patagonia Storm Shift review: the same rating bars, specs and pros and cons used in the gear guide's product cards, laid out in the review's two-column page, followed by shop buttons and a link back to the Best Ski Jackets guide">
+  <figcaption>The same rating bars and pros and cons, inside a review.</figcaption>
+</figure>
+
 <figure class="cs-figure cs-figure--two-up">
   <div class="cs-figure__pair">
     <img src="/assets/better-trail/live-gear-guide.jpg" alt="The top of Better Trail's Best Ski Jackets guide: a wide skiing photo, breadcrumb, title, three authors with an update date, an affiliate disclosure and a table of contents">
