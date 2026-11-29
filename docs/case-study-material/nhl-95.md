@@ -168,3 +168,5 @@ Short names below: **md** = `src/projects/nhl-95-rosters.md`, **ventures** = `ve
 **Why this matters for the write-up.** It's a clear before/after of the same data: a fan's sprawling, mixed-scale workbook turned into one filterable, colour-coded, mid-game-friendly view, with new composite ratings for building lines. Side-by-side screenshots of the two would be the strongest visual on the page.
 
 **Page written (2026-11-29):** drafted from the grill answers above with the writing-case-studies skill.
+
+**Correction (Jon, 2026-11-29):** the shared spreadsheet is a direct extract from the game data. Jon didn't add or modify anything. The section above comparing it with a 22-sheet community workbook, and describing "Jon's own composite ratings", a team rating and a single rescaled 0–99 scale, is wrong and shouldn't be used.
