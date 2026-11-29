@@ -1,47 +1,60 @@
 ---
-title: "A simple way to see every NHL '95 player's stats"
+title: "Making NHL '95 a little more playable"
 name: "NHL '95 Player Stats"
 cover: "/assets/nhl-95/nhl-95-site.jpg"
 type: side
 year: 2017
-displayYear: "2016-2017"
+displayYear: "Circa 2017"
 sortYear: 2017
 role: "Designer & Developer"
 link: "https://nhl-95.com/"
 skills: ["UX Design", "Information Design", "Front-End Development"]
-summary: "A spreadsheet, then a small website, that shows NHL '95's player stats, including the ones the game hides, so we could build lines mid-game."
+summary: "A simple companion website that makes player ratings easier to access in a classic Sega Genesis hockey game."
 order: 4
 ---
 
-At Timberland, a few of us played NHL '95 on my Sega Genesis, on a small tube TV. The player stats matter a lot in that game, but they're hard to find and hard to read, and some are hidden entirely. The NHL '95 online community, still playing and running tournaments, had extracted every player's ratings straight from the game data. I turned that extract into something we could use in the middle of a game: first a spreadsheet, then a website.
+<figure class="cs-figure cs-figure--wide">
+  <img src="/assets/nhl-95/nhl-95-site.jpg" alt="The NHL 95 Player Stats home page: a grid of team logos and names">
+  <figcaption>The site's home page: every team in the game.</figcaption>
+</figure>
 
-## The spreadsheet
+## A better way to build a team
 
-I put it in a Google Sheet everyone could open, easy to filter and search, with the ratings colour-coded so you could see a player's strengths and weaknesses at a glance. It showed every stat, including the ones the game hides.
+While working at Timberland, a few of us regularly played NHL '95 on my Sega Genesis. Player ratings have a meaningful impact on how the game plays, but they're cumbersome to access during a game, and some aren't exposed at all.
+
+The still-active NHL '95 online community had extracted every player's ratings directly from the game data. I saw an opportunity to make that information more useful.
+
+## Starting with a spreadsheet
+
+I organized the data into a shared Google Sheet, making every player and rating searchable, filterable, and color-coded to make strengths and weaknesses immediately apparent.
 
 <figure class="cs-figure">
   <img src="/assets/nhl-95/nhl-95-spreadsheet.jpg" alt="The shared Google Sheet of NHL '95 player stats: team, number and name frozen on the left, then position, handedness and ratings in colour-coded columns">
   <figcaption>The shared sheet.</figcaption>
 </figure>
 
-We used it mid-game to make substitutions and to build lines the way real coaches do, like putting a left-handed shooter on the right wing, and moving better players onto the one line we actually played. It made the game feel like managing a team instead of playing the default lines.
+We started using it during games to make substitutions, experiment with line combinations, and make more informed coaching decisions. It added another dimension to a game we'd already played countless times.
 
-## The website
+## Making it more accessible
 
-The sheet wasn't great on a phone, so a few months later I hand-coded a small responsive site in HTML, CSS and PHP: every team, then each team's roster with the stats you can see in the game. The hidden ones are only in the sheet. It's very much a site of its time.
+The spreadsheet worked well enough on a computer, but wasn't particularly easy to use on a phone. I built a lightweight, responsive website from scratch using HTML, CSS, and PHP, organizing the core player ratings into easily accessible team rosters.
 
 <figure class="cs-figure cs-figure--two-up">
   <div class="cs-figure__pair">
-    <img src="/assets/nhl-95/nhl-95-site.jpg" alt="The NHL 95 Player Stats home page: a grid of team logos and names">
-    <img src="/assets/nhl-95/nhl-95-team.jpg" alt="The Hartford Whalers page: the team logo above a roster table with each player's position, handedness and ratings">
+    <img src="/assets/nhl-95/nhl-95-team.jpg" alt="The Hartford Whalers page on desktop: the team logo above a roster table with each player's position, handedness and ratings">
+    <img src="/assets/nhl-95/nhl-95-team-mobile.jpg" alt="The same Hartford Whalers page on a phone: a back link, the team logo and the roster table, with star players' rows highlighted">
   </div>
-  <figcaption>The site: pick a team, then read its roster.</figcaption>
+  <figcaption>A team page on desktop and on a phone.</figcaption>
 </figure>
 
-## Where it stands
+I made it publicly available for anyone else who might find it useful.
 
-When the domain registration lapsed, strangers messaged me on Twitter asking for the site back. People I'd never met had found it and were using it to play. I renewed it, set it to auto-renew, and it's still up. I don't know how many people use it.
+## An unexpected audience
 
-## What I learned
+Some time later, I let the domain registration lapse. Strangers started reaching out on Twitter asking me to bring the site back.
 
-You can just make things, and you can just fix things. Small improvements nobody asked for find their people. If I rebuilt it today, I'd put the hidden stats on the site and do a lot more with it.
+What began as a spreadsheet for a few coworkers had quietly found an audience of its own. I renewed the domain, and the site remains online today.
+
+It was a small but lasting reminder that making something useful doesn't have to be complicated.
+
+[Visit nhl-95.com](https://nhl-95.com/)
