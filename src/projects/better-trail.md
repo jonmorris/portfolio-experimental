@@ -2,7 +2,7 @@
 title: "Building trust in outdoor gear recommendations"
 name: "Better Trail"
 cover: "/assets/better-trail/better-trail-second-hero.png"
-type: work
+type: case-study
 year: 2024
 role: "Senior UX Designer"
 link: "https://bettertrail.com/"

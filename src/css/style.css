@@ -30,7 +30,7 @@
   --border-strong: #313b47;
   --accent: #5eead4;
   --accent-fg: #04211c;
-  --work: #5eead4;
+  --case-study: #5eead4;
   --side: #fbbf77;
   --selection: rgba(94, 234, 212, 0.25);
 }
@@ -46,7 +46,7 @@
   --border-strong: #c9c9bd;
   --accent: #0d9488;
   --accent-fg: #ffffff;
-  --work: #0d9488;
+  --case-study: #0d9488;
   --side: #b45309;
   --selection: rgba(13, 148, 136, 0.18);
 }
@@ -490,8 +490,8 @@ main {
   border-radius: 999px;
   border: var(--border-w) solid currentColor;
 }
-.tag--work {
-  color: var(--work);
+.tag--case-study {
+  color: var(--case-study);
 }
 .tag--side {
   color: var(--side);
@@ -590,6 +590,7 @@ main {
   display: inline-block;
   font-size: 0.82rem;
   color: var(--fg-muted);
+  margin-top: 1.5rem;
   margin-bottom: 2rem;
 }
 .back-link:hover {

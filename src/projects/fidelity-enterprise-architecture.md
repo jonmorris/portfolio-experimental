@@ -1,7 +1,7 @@
 ---
 title: "Demystifying enterprise architecture"
 name: "Fidelity Enterprise Architecture"
-type: work
+type: case-study
 year: 2026
 displayYear: "2025-2026"
 sortYear: 2026

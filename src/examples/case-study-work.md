@@ -2,7 +2,7 @@
 title: "Cutting the wait out of patient scheduling"
 name: "Meridian Health (TEMPLATE EXAMPLE)"
 cover: "/assets/examples/example-hero.svg"
-type: work
+type: case-study
 year: 2025
 role: "Senior UX Designer"
 client: "Meridian Health"

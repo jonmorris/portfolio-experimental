@@ -1,4 +1,4 @@
-// Client-side project filtering by type (all / work / side).
+// Client-side project filtering by type (all / case-study / side).
 (function () {
   const buttons = document.querySelectorAll(".filter-btn");
   const cards = document.querySelectorAll("#project-grid .project-card");

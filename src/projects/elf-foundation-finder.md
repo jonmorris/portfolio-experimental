@@ -1,7 +1,7 @@
 ---
 title: "Enabling makeup matching with AI"
 name: "E.L.F. Foundation Finder"
-type: work
+type: case-study
 year: 2023
 role: "Senior UX Designer"
 skills: ["Product Strategy", "UX Design", "UI Design", "App Design", "User Research"]
