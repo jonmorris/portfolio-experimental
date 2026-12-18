@@ -40,9 +40,10 @@ Raw material for a case-study write-up. Unjudged; gaps are questions, not verdic
    - **Search results:** future, redesign them to be clearer.
    - **Subscriptions:** just shipped, users can subscribe to individual items and to capabilities.
 
+9. **The old design system** (Jon, 2026-12-18): a legacy design system used across Fidelity, not one Jon built. The current page's "created and maintained a dedicated design system" needs correcting.
+
 ## Open questions
 
-- The old design system: did Jon create it (the old page says he "created and maintained a dedicated design system")?
 - The two or three decisions that carry the story: situation, options, choice, cost.
 - What does "a little research help" mean: who, what methods, what it changed?
 - What's shipped, what's designed, and what's next, right now?
