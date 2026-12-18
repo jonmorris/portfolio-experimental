@@ -52,7 +52,11 @@ Raw material for a case-study write-up. Unjudged; gaps are questions, not verdic
 
 11. **The researcher's work** (Jon: "yes, roughly", 2026-12-18): research has shaped the chatbot, the new detail-page designs and findability in general. The suggestion he accepted roughly: interviews or usability sessions that shaped the detail-page and homepage redesigns, such as finding that people arrive looking for one specific tool. Specific methods and findings: `[[?]]`.
 
+12. **Detail pages:** parked (Jon: "it's complicated", come back with more time). Suggestion put to him, not confirmed: lead with whether the tool is approved, what to use instead and who owns it.
+
 ## Open questions
 
 - The two or three decisions that carry the story: situation, options, choice, cost.
 - Research: what specific findings changed a design?
+- Detail pages: what's changing and why (parked, item 12).
+- The decision where the obvious choice was wrong (parked, item 7).
