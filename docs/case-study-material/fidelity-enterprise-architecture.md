@@ -50,7 +50,9 @@ Raw material for a case-study write-up. Unjudged; gaps are questions, not verdic
    - **Jon in code:** over the past year he has been getting set up as a developer, with repo access, working in code; also using Figma's agents and Figma Make.
    - The product's internal name is left out of this file on purpose: the repo is public.
 
+11. **The researcher's work** (Jon: "yes, roughly", 2026-12-18): research has shaped the chatbot, the new detail-page designs and findability in general. The suggestion he accepted roughly: interviews or usability sessions that shaped the detail-page and homepage redesigns, such as finding that people arrive looking for one specific tool. Specific methods and findings: `[[?]]`.
+
 ## Open questions
 
 - The two or three decisions that carry the story: situation, options, choice, cost.
-- Research: a full-time researcher joined around July 2026. What have they done, and what did it change?
+- Research: what specific findings changed a design?
