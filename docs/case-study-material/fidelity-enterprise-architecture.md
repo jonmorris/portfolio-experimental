@@ -42,9 +42,15 @@ Raw material for a case-study write-up. Unjudged; gaps are questions, not verdic
 
 9. **The old design system** (Jon, 2026-12-18): a legacy design system used across Fidelity, not one Jon built. The current page's "created and maintained a dedicated design system" needs correcting.
 
+10. **Team, and how it changed** (Jon, 2026-12-18):
+   - **As of about July 2026:** three dev teams. One for the main site, one for the metrics side, and one for the software bill of materials (SBOM), an entirely separate website and tool whose data the main product partly pulls in.
+   - **Then:** the SBOM team moved to another group and off Jon's plate. At the same time a full-time researcher joined Jon's team.
+   - **Recently:** the two remaining dev teams combined into one ("which is great").
+   - **Above the dev team:** a product team. Jon floats between both.
+   - **Jon in code:** over the past year he has been getting set up as a developer, with repo access, working in code; also using Figma's agents and Figma Make.
+   - The product's internal name is left out of this file on purpose: the repo is public.
+
 ## Open questions
 
 - The two or three decisions that carry the story: situation, options, choice, cost.
-- What does "a little research help" mean: who, what methods, what it changed?
-- What's shipped, what's designed, and what's next, right now?
-- Team: who else is on the product (PMs, engineers, other designers)?
+- Research: a full-time researcher joined around July 2026. What have they done, and what did it change?
