@@ -100,7 +100,7 @@ What's shipped:
 - 20 games live in beta
 - Thousands of visits so far, though I can't yet tell how many were people
 
-What I've learned: people like it, but it's new and they don't quite know what to do with it yet. [[Two or three specific things you saw players do in casual testing.]]
+What I've learned: people like it, but it's new and they don't quite know what to do with it yet.
 
 What's still to prove: visits don't tell me much. What I want is someone at the table reaching for their phone instead of the book. The measures that get at that are how fast people find a rule, whether they get it right, how often they give up, and whether they'd pick the site again. The layout and navigation shown here are the redesign. Next is testing it with players at the table.
 
