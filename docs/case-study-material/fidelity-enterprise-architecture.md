@@ -30,9 +30,19 @@ Raw material for a case-study write-up. Unjudged; gaps are questions, not verdic
    - **Published page:** the redesign described in the present tense as design work (structure, design system, AI workflow), no outcomes that haven't happened, plus one line saying it's rolling out.
    - **Future draft, unpublished:** the "six months on" version, kept as a draft to swap in once the work ships, with real results filled in then.
 
+6. **How AI fits** (Jon: "yes, roughly" to a suggestion): AI turns rough flows into working coded prototypes and design-system components rather than static mockups; that's how one designer covers the whole application for three teams. Refined by item 8: Jon is doing the design-system migration himself in code, in VS Code with Copilot.
+7. **A decision where the obvious choice was wrong:** parked; Jon wants to think about it. The suggestion put to him (not confirmed): the capability tree as main navigation versus starting from a search by tool name.
+8. **Where it stands** (Jon, 2026-12-18):
+   - **Design system:** moving the product from its old design system to Fidelity's company-wide one (FDS). Jon is testing working in code himself, doing the full FDS transition in VS Code with Copilot.
+   - **Research assistant chatbot:** the team is currently optimizing it.
+   - **Homepage:** next, enhance it so it's more navigable.
+   - **Detail pages:** redesign in progress.
+   - **Search results:** future, redesign them to be clearer.
+   - **Subscriptions:** just shipped, users can subscribe to individual items and to capabilities.
+
 ## Open questions
 
-- How does the AI fit into the work, concretely? (What did it do, what did Jon do, what changed because of it?)
+- The old design system: did Jon create it (the old page says he "created and maintained a dedicated design system")?
 - The two or three decisions that carry the story: situation, options, choice, cost.
 - What does "a little research help" mean: who, what methods, what it changed?
 - What's shipped, what's designed, and what's next, right now?
