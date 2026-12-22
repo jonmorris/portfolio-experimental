@@ -13,8 +13,8 @@ order: 0
 ---
 
 <figure class="cs-figure cs-figure--wide">
-  <img src="/assets/leviathan-mech/splinter-finished.jpg" alt="A finished dark grey Splinter from above: two separate halves joined by a purple cable, with black keycaps and three modifier keys in blue, yellow and pink">
-  <figcaption>A finished Splinter. One cable goes to the computer, the other joins the halves.</figcaption>
+  <img src="/assets/leviathan-mech/splinter-white-right.jpg" alt="The right half of a white Splinter on a wooden table, with cream, blue and yellow keycaps and a gold knob in the top corner. Spare keycaps lie beside it">
+  <figcaption>The right half of a Splinter. The left half is a separate piece, joined by a cable. The gold knob is a rotary encoder.</figcaption>
 </figure>
 
 Splinter is a split 40% mechanical keyboard. After years in the hobby and somewhere between 14 and 16 keyboards, I knew exactly what I wanted, and nobody made it. So I designed it. It started as a board for me. Other people in the 40% keyboard community wanted one too, so I ran a small production batch through my own brand, Leviathan Mech, which paid for the design.
