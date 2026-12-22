@@ -12,8 +12,8 @@ order: 0
 ---
 
 <figure class="cs-figure cs-figure--wide">
-  <img src="/assets/leviathan-mech/splinter-hero.png" alt="Machined Splinter keyboard cases from the production run, in black, grey, white, cream and purple, laid out on a wooden table">
-  <figcaption>Machined Splinter cases from the production run.</figcaption>
+  <img src="/assets/leviathan-mech/splinter-finished.jpg" alt="A finished dark grey Splinter from above: two separate halves joined by a purple cable, with black keycaps and three modifier keys in blue, yellow and pink">
+  <figcaption>A finished Splinter. One cable goes to the computer, the other joins the halves.</figcaption>
 </figure>
 
 Splinter is a split 40% mechanical keyboard. After years in the hobby and somewhere between 14 and 16 keyboards, I knew exactly what I wanted, and nobody made it. So I designed it. It started as a board for me. Other people in the 40% keyboard community wanted one too, so I ran a small production batch through my own brand, Leviathan Mech, which paid for the design.
@@ -25,6 +25,11 @@ I wrote the design, made every decision and ran the project. A well-known commun
 ## A keyboard nothing on the market offered
 
 I started from the layout and the requirements: a 40%, split in two, with 3u spacebars and columns of navigation keys. Then the look: chunky and industrial, like the boards I kept coming back to. Everything after that refined those.
+
+<figure class="cs-figure">
+  <img src="/assets/leviathan-mech/splinter-layout.png" alt="Splinter layout diagram: two halves with a column of rotary encoder positions on each outer edge, four on the left and two on the right, an arrow cluster at the bottom right, and the spacebars in green, each either one 3u key or a 1.75u and 1.25u pair">
+  <figcaption>The layout. The spacebars, in green, sit where your thumbs fall, not where they'd fit on an unsplit bottom row. Push the halves together and they'd overlap. RE marks the keys that can be rotary encoders.</figcaption>
+</figure>
 
 The electronics stayed simple: wired only, with USB-C to the computer and USB-C between the halves. No Bluetooth and no battery, so parts are easy to find and the ports match at the back.
 
@@ -38,13 +43,39 @@ The letter keys use a hybrid mount. It's a gasket mount, with rubber on both sid
 
 Two circuit boards with a wired link would have kept the stiff part and the soft part apart, but added complexity. Instead it's one board with thin flexible bridges between the navigation columns and the letters, so the rigid mount doesn't stop the letters flexing. I tested it on prototype boards in 3D-printed cases until the flex felt even across every key, with no dead or hard spots.
 
+<figure class="cs-figure cs-figure--two-up">
+  <div class="cs-figure__pair">
+    <img src="/assets/leviathan-mech/splinter-flex-bridges.jpg" alt="Underside of a purple circuit board in a lilac 3D-printed case: the navigation column on the left is joined to the letters by two thin S-shaped strips of circuit board">
+    <img src="/assets/leviathan-mech/splinter-leaf-spring.jpg" alt="Corner of a white plate and purple circuit board in a blue 3D-printed case: a slot cut in the plate leaves a thin arm, held at its end by a screw with black rubber rings">
+  </div>
+  <figcaption>Inside two printed test cases. First, the S-shaped bridges between the navigation column and the letters. Second, a leaf spring: a slot in the white plate leaves a thin arm that can flex, with rubber where it's screwed down.</figcaption>
+</figure>
+
+<figure class="cs-figure cs-figure--two-up">
+  <div class="cs-figure__pair">
+    <img src="/assets/leviathan-mech/splinter-printed-left.jpg" alt="Left half of a lilac 3D-printed Splinter on a wooden desk, with a column of four navigation keys left of the letters and one wide spacebar">
+    <img src="/assets/leviathan-mech/splinter-printed-right.jpg" alt="Right half of the same keyboard, with a rotary encoder knob above one key in the navigation column, and an arrow cluster at the bottom right">
+  </div>
+  <figcaption>A 3D-printed prototype in May 2024, before the production run. The knob at the top right is a rotary encoder.</figcaption>
+</figure>
+
 There are two plates, for two feels. FR4, the fibreglass circuit boards are made of, is firm enough for leaf springs and soft enough to feel good, and the board maker can make it in the same order. POM flexes on its own, so that plate is solid, with no leaf springs, for a different feel and sound.
 
 ## Getting it made, then making it cheaper
 
 It sold as a group buy: buyers pay up front, and the run is made and shipped months later. Twelve machined aluminium and brass boards went out at $550. Partway through, after buyers had paid, unexpected tariffs added about 50% to the cost of the cases and circuit boards. I absorbed it rather than charge anyone more, and offered an optional contribution. A few people chipped in.
 
+<figure class="cs-figure cs-figure--wide">
+  <img src="/assets/leviathan-mech/splinter-hero.png" alt="Machined Splinter keyboard cases from the production run, in black, grey, white, cream and purple, laid out on a wooden table">
+  <figcaption>Machined Splinter cases from the production run.</figcaption>
+</figure>
+
 For people who didn't want to spend $550, there's a 3D-printed version: about 60 to 80% of the experience for about $50 for the case. The PCB designer adapted it from the machined design. The top prints face down for a clean surface, the mounting points take different screws, and the fit allows for the play between printed parts. Printed cases usually use heat-set screw inserts, and I ruled them out. They're hard to get right, one bad insert means reprinting the case, and it was too much to ask of buyers printing their own from the files and hardware kits. Press-fit magnets replaced them, with the case setting the depth, so it's repeatable for buyers and for me. Getting the magnet type and strength right took a few rounds.
+
+<figure class="cs-figure">
+  <img src="/assets/leviathan-mech/splinter-printed-case.jpg" alt="An empty black 3D-printed right-hand case on a workbench, with an even, finely textured top, next to loose screws and a box of brass inserts">
+  <figcaption>A 3D-printed case on the bench. The even texture on top comes from printing it face down.</figcaption>
+</figure>
 
 ## Where it stands
 
@@ -52,6 +83,14 @@ For people who didn't want to spend $550, there's a 3D-printed version: about 60
 - Design costs covered, with a small profit even after the tariffs
 
 That was the goal: cover the costs and end up with a couple of boards for myself.
+
+<figure class="cs-figure cs-figure--two-up">
+  <div class="cs-figure__pair">
+    <img src="/assets/leviathan-mech/splinter-owner-purple.jpg" alt="A purple Splinter on weathered teal decking, with lilac and black keycaps, turquoise arrow keys and split spacebars">
+    <img src="/assets/leviathan-mech/splinter-owner-white.jpg" alt="A white Splinter on a wooden desk, with black keycaps, a band of red, yellow, green and blue letters, a knob at the top left and full-width spacebars">
+  </div>
+  <figcaption>Two owners' boards, in their own photos. The purple one uses split spacebars, the white one 3u spacebars and a rotary encoder.</figcaption>
+</figure>
 
 ## What I'd do differently
 
