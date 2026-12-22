@@ -42,6 +42,7 @@
   ],
   "social": [
     { "label": "github", "url": "https://github.com/jonmorris" },
+    { "label": "linkedin", "url": "https://www.linkedin.com/in/jonpmorris/" },
     { "label": "email", "url": "mailto:jonmorris451@gmail.com" }
   ]
 }
