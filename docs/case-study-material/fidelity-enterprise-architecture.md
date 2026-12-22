@@ -62,6 +62,20 @@ Raw material for a case-study write-up. Unjudged; gaps are questions, not verdic
    - **The shift:** Jon moved to the manager's way. It was "kind of fine", and a lot less work. After it happened once more, Jon asked in a one-on-one whether he just wanted the end result. The manager: he trusts that Jon knows what he's doing, wants to see the best thing Jon could come up with, doesn't need to see how he got there, and knows that if something needs questioning, the other work exists and they can look at it.
    - **Where Jon landed:** what felt like friction turned out fine. The original way still has merit: much of that work has to happen anyway and was always useful. He'd still like to add some documentation of design decisions, and how they were reached, to the process.
 
+14. **Decision: getting the product onto FDS, and how designs reach the developers** (Jon, 2026-12-22, "the uncut gem, we can refine it"). Jon asked to keep out anything that reads as complaining about Fidelity; this entry is written neutrally for that reason.
+   - **The situation:** the product has to move to FDS, Fidelity's company-wide design system, which another team owns. Jon is the only designer. Old look versus new, in short: blue versus green, plus new type and other changes.
+   - **First attempt, about a year ago** (Jon has been there about a year and a half): Jon learned FDS and handed the dev team a lot of material; they began using FDS's coded components. Progress was slow, the UI still looks the old way, and it stalled as other work took priority.
+   - **The reframe:** Jon combined the migration with a second question: with AI tools, what's the best way to deliver designs to developers? Today developers take Figma screenshots into Copilot, their standard tool. Direct Figma-to-code connections aren't available in this environment.
+   - **Options tried, on a spectrum:**
+     - **Figma Make:** slightly better; the dev team liked it. Jon wasn't convinced it was viable at scale (credits for the whole product).
+     - **A simple HTML prototype:** design in Figma, bring it into VS Code, reshape it in code, hand that over as a better reference for Copilot.
+     - **Furthest end:** Jon implements the changes himself.
+   - **What he's doing now:** he duplicated the product's repo and, in VS Code with Copilot, is redesigning the whole site in FDS directly in code: a new front end on top of the real repo, so it reflects exactly how the application is built and works. Going "pretty well".
+   - **Target, at minimum:** full redesign status. The whole UI in FDS, working largely as it does today (new colours and fonts, some simple layout changes).
+   - **Why this way:** it's much closer to what the real application needs, so less translation and less work for the dev team. Jon expects his code won't go straight into the repo; at the least it's a far better reference.
+   - **Longer term, if it holds up:** Jon works directly in the real repo on feature branches. For each change he uses whatever tool fits (Figma Make, or code directly for a simple change), makes the UI change, and the dev team takes it from there to production-ready.
+   - **Trade-offs and open:** `[[What does this approach cost: time away from other design work, risks, what developers think of it?]]`
+
 ## Open questions
 
 - The two or three decisions that carry the story: situation, options, choice, cost.
