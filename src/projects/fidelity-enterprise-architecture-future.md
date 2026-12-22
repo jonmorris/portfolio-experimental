@@ -79,4 +79,6 @@ As of [[month and year]]:
 
 ## What I'd do differently
 
-[[What you'd do differently. One possibility from our conversation: moving the source of truth into code sooner, instead of working on screenshots for most of the first year.]]
+In the fall of my first year I proposed a full redesign. I said it would take six months, which was honest at the time, since I had to fit it around everything else I was doing. We went with small agile changes instead.
+
+Looking back, I'd have built the redesign first and shown it, instead of asking. Even an unfinished version would have been easier to sell than a six-month estimate, and most of the work would already be done. It would still have needed iterating, of course. Now that I'm more established, and with AI in the mix, I think I could do it a lot faster.
