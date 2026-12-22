@@ -84,6 +84,14 @@ For people who didn't want to spend $550, there's a 3D-printed version: about 60
 
 That was the goal: cover the costs and end up with a couple of boards for myself.
 
+<figure class="cs-figure cs-figure--two-up">
+  <div class="cs-figure__pair">
+    <img src="/assets/leviathan-mech/splinter-owner-purple.jpg" alt="A purple Splinter on weathered teal decking, with lilac and black keycaps, turquoise arrow keys and split spacebars">
+    <img src="/assets/leviathan-mech/splinter-owner-white.jpg" alt="A white Splinter on a wooden desk, with black keycaps, a band of red, yellow, green and blue letters, a knob at the top left and full-width spacebars">
+  </div>
+  <figcaption>Two owners' boards, in their own photos. The purple one uses split spacebars, the white one 3u spacebars and a rotary encoder.</figcaption>
+</figure>
+
 ## What I'd do differently
 
 Nothing about the board. It's exactly what I wanted. As a product, though, it uses too much aluminium and brass: 8 to 10 pounds, expensive to make and ship, and a thin margin on a small run. Next might be another run of this version, if there's interest, and a Splinter Light with the same case designer: the same layout and requirements in a much smaller case that travels well.
