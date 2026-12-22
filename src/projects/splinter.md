@@ -34,6 +34,11 @@ I started from the layout and the requirements: a 40%, split in two, with 3u spa
 
 The electronics stayed simple: wired only, with USB-C to the computer and USB-C between the halves. No Bluetooth and no battery, so parts are easy to find and the ports match at the back.
 
+<figure class="cs-figure">
+  <img src="/assets/leviathan-mech/splinter-thumb-2.png" alt="Both halves of a purple Splinter on a dark table: the left with lilac and black keycaps, the right with bare switches">
+  <figcaption>The chunky look: thick, angled edges around a small set of keys. The right half is still waiting for its keycaps.</figcaption>
+</figure>
+
 ## Making the typing feel even
 
 How a keyboard feels comes down to how the plate and circuit board are mounted, and I wanted different behaviour in different places.
@@ -62,6 +67,14 @@ Two circuit boards with a wired link would have kept the stiff part and the soft
 
 There are two plates, for two feels. FR4, the fibreglass circuit boards are made of, is firm enough for leaf springs and soft enough to feel good, and the board maker can make it in the same order. POM flexes on its own, so that plate is solid, with no leaf springs, for a different feel and sound.
 
+<figure class="cs-figure cs-figure--two-up">
+  <div class="cs-figure__pair">
+    <img src="/assets/leviathan-mech/splinter-switches-close.jpg" alt="Close-up of purple switches in a pale plate inside a purple aluminium case">
+    <img src="/assets/leviathan-mech/splinter-switches.jpg" alt="The whole right half of the same keyboard with switches fitted and no keycaps">
+  </div>
+  <figcaption>The switches clip into the plate, the pale sheet between them, so the plate's material changes how the letter keys feel.</figcaption>
+</figure>
+
 ## Getting it made, then making it cheaper
 
 It sold as a group buy: buyers pay up front, and the run is made and shipped months later. Twelve machined aluminium and brass boards went out at $550. Partway through, after buyers had paid, unexpected tariffs added about 50% to the cost of the cases and circuit boards. I absorbed it rather than charge anyone more, and offered an optional contribution. A few people chipped in.
@@ -69,6 +82,14 @@ It sold as a group buy: buyers pay up front, and the run is made and shipped mon
 <figure class="cs-figure cs-figure--wide">
   <img src="/assets/leviathan-mech/splinter-hero.png" alt="Machined Splinter keyboard cases from the production run, in black, grey, white, cream and purple, laid out on a wooden table">
   <figcaption>Machined Splinter cases from the production run.</figcaption>
+</figure>
+
+<figure class="cs-figure cs-figure--two-up">
+  <div class="cs-figure__pair">
+    <img src="/assets/leviathan-mech/splinter-cases-angle.jpg" alt="Empty machined cases in cream, dark grey, white and purple on a desk mat, gold-coloured inside">
+    <img src="/assets/leviathan-mech/splinter-cases-front.jpg" alt="More empty cases seen from the front: a purple half above two dark halves, with cream and white behind">
+  </div>
+  <figcaption>The cases before assembly. The long narrow opening holds the navigation column, and the small one at the bottom holds the spacebars.</figcaption>
 </figure>
 
 For people who didn't want to spend $550, there's a 3D-printed version: about 60 to 80% of the experience for about $50 for the case. The PCB designer adapted it from the machined design. The top prints face down for a clean surface, the mounting points take different screws, and the fit allows for the play between printed parts. Printed cases usually use heat-set screw inserts, and I ruled them out. They're hard to get right, one bad insert means reprinting the case, and it was too much to ask of buyers printing their own from the files and hardware kits. Press-fit magnets replaced them, with the case setting the depth, so it's repeatable for buyers and for me. Getting the magnet type and strength right took a few rounds.
@@ -91,6 +112,11 @@ That was the goal: cover the costs and end up with a couple of boards for myself
     <img src="/assets/leviathan-mech/splinter-owner-white.jpg" alt="A white Splinter on a wooden desk, with black keycaps, a band of red, yellow, green and blue letters, a knob at the top left and full-width spacebars">
   </div>
   <figcaption>Two owners' boards, in their own photos. The purple one uses split spacebars, the white one 3u spacebars and a rotary encoder.</figcaption>
+</figure>
+
+<figure class="cs-figure">
+  <img src="/assets/leviathan-mech/splinter-half-built.jpg" alt="Both halves of a purple Splinter on a wooden table, the left with lilac and black keycaps, the right with bare purple switches">
+  <figcaption>A photo from an owner, partway through their build.</figcaption>
 </figure>
 
 ## What I'd do differently
