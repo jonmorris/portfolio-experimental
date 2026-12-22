@@ -1,6 +1,7 @@
 ---
 title: "Redesigning Monopoly Deal for readability and accessibility"
 name: "Monopoly Deal"
+cover: "/assets/monopoly-deal/cover.jpg"
 type: side
 year: 2024
 role: "Designer"

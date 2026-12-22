@@ -1,6 +1,7 @@
 ---
 title: "Exactly the answer you came for"
 name: "Pamphlet"
+cover: "/assets/the-pamphlet/cover.jpg"
 type: side
 year: 2026
 displayYear: "2024-2026"
