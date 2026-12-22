@@ -7,14 +7,69 @@ displayYear: "2025-2026"
 sortYear: 2026
 role: "Principal UX Designer"
 skills: ["Product Strategy", "UX Design", "UI Design", "Information Architecture", "Design Systems"]
-summary: "Fidelity's internal enterprise architecture blueprint is critical infrastructure used across the company. As the principal designer on the product, I've worked across the whole experience: navigation, search, accessibility, and a new design system rolled out across the platform. This work is internal and confidential."
+summary: "An internal tool that tells people across Fidelity which technologies they're allowed to use. I'm the only designer on it, and I'm moving its whole UI onto Fidelity's design system myself, in code, with AI."
 order: 0
 ---
 
-## Overview
+Before a team at Fidelity uses a piece of technology, someone has to check whether it's approved. This internal tool is where they check. It maps the company's technology by capability and shows whether each tool is approved.
 
-At Fidelity, I worked on the design of an enterprise architecture capability tree. An internal tool that helps teams navigate, understand, and assess the organization's complex technology ecosystem. The product was intended to track tech usage, company dispositions on if a given tool was approved for use, and to serve as a quick way to help a user find the data they needed related to those items.
+I joined in July 2025 as the only designer on it. What I found was a product with no source of truth for its UI. Pages had been designed on top of screenshots of other pages, until no two looked quite alike. My job, as it's turned out, is to give it one. Right now that means moving the whole product onto Fidelity's company-wide design system, and doing a lot of that work myself, in code.
 
-I provided ongoing design support for three agile development teams while also leading broader usability initiatives. When I joined, the product was midway through its lifecycle and lacked rigorous UX foundations, so I focused on strengthening its information architecture to make complex capabilities easier to navigate and understand. I introduced usability and accessibility improvements, created and maintained a dedicated design system, and ran targeted research projects to better align the product with user needs. This work not only supported day-to-day delivery but also enabled faster stakeholder decision-making and set the product up to scale effectively for the long term.
+The product is internal and confidential, so there are no real screens here. The diagrams are redrawn with made-up labels.
 
-*This product is an internal confidential product so I can only share generalities and can't share any actual images of my work.*
+## My role
+
+I own the UI and interaction design across the whole product, and more and more I'm working in the code too. I sit between the product team and the developers.
+
+I started with three development teams. That's now one, and a full-time researcher joined me around July 2026.
+
+## No source of truth
+
+Before I arrived, the product was designed fast. When a change didn't exist in Figma, the designer took a screenshot of the live site, designed on top of it and handed that over. It kept up with an agile team, but nothing tied one page to the next. Figma stopped matching the product, and there was never a design system holding it together.
+
+You can see it in the pages. Listing pages look different depending on the category. Detail pages each differ in their own way, because new requirements went wherever there was room.
+
+I couldn't stop and fix it at first. The team needed designs at the same speed, so for most of my first year I worked the same way.
+
+The clearest example is the small label that says whether you're allowed to use something. On most pages it's the most important thing there. When I tried changing it in the code, I found it was styled in five different places, so its text colour and padding changed from page to page.
+
+[[Diagram: the approval label as it appears in five places, then as one component. Redrawn, made-up labels.]]
+
+The obvious fix was to rebuild the whole product in Figma and hand that over. I decided against it. The live site had drifted away from every Figma file before, and a full redesign in Figma would likely go the same way, out of date before it shipped. So the source of truth goes in the code instead. Each component gets one definition, used everywhere and changed in one place. There's one kind of button, and nobody makes a new one. Figma stays for exploring ideas.
+
+## Moving to the design system as one designer
+
+Fidelity has a company-wide design system, FDS, run by another team. The product still uses an older one. At the simplest level, blue becomes green, with new type and new components.
+
+My first try, about a year ago, went the usual way. I learned FDS and gave the developers designs, and they started using FDS's coded components. It went slowly, other work came first and it stalled. The product still looks the old way.
+
+This winter I came back to it with a second question attached. With AI in the picture, what's the best way to get a design to the developers? Today they paste screenshots of Figma into Copilot, and tools that connect Figma straight to code aren't available to us. I tried a few answers, from lightest to heaviest:
+
+- Figma Make. It was a bit better, and the developers liked it, but I wasn't sure it would stretch to the whole product.
+- A simple coded prototype. I'd design in Figma, rebuild it in VS Code and hand that over as a sharper reference.
+- Doing it myself, in the real code.
+
+I went with the far end, but kept it safe. I copied the product's repo and I'm building a new front end on top of it in FDS, in VS Code with Copilot. Because it sits on the real code, it works the way the product actually works, so there's much less for the developers to translate. I don't expect my code to go straight into production. At the least, it's the most exact reference they've had.
+
+[[Diagram: the ways a design can reach the developers, from a screenshot to a front end built on the real code.]]
+
+The timing made it cheap to try. The end of the year is quiet, with a code freeze, and I'd finally got access to the code. About 16 hours in, I have the page templates and a good likeness of the whole site in FDS. There's a lot of refining still to do. If it fails, we learn what not to do. If it works, it could change how design gets to the developers.
+
+The open question is whether the developers take to it. If they do, the next step is working in the real repo on feature branches. I'd make each UI change with whatever tool fits, and the developers would take it from there to production.
+
+## Where it stands
+
+As of December 2026:
+
+- People can now subscribe to a single item or a whole capability. That shipped recently.
+- I'm partway through redesigning the detail pages.
+- The homepage is next, to make it easier to find your way around.
+- Search results come after that.
+- With our researcher, we're improving the product's research assistant chatbot and how people find things in general.
+- The FDS front end is still an experiment.
+
+What would tell me it's working: the developers building from my branch instead of from screenshots, and the approval label looking the same on every page.
+
+## What I'd do differently
+
+[[What you'd do differently. One possibility from our conversation: moving the source of truth into code sooner, instead of working on screenshots for most of the first year.]]
