@@ -36,6 +36,15 @@ the named qualities; don't clone any single site wholesale.
   thinking, and print/screen-print craft — the energetic counterweight to the quieter editorial
   style of the other two.
 
+## Saved for a future design iteration
+
+Sites Jon liked that aren't part of the canon yet. Don't apply them to current design decisions;
+look at them when the next design iteration starts, then add a "why" and move them into the
+list above, or drop them.
+
+- **tcballard.dev** — https://tcballard.dev/ — saved 2026-12-15. Why: not written yet (the site
+  couldn't be reached from this environment).
+
 ## Common threads
 
 <!-- As the lists grow, capture the recurring qualities across them — the through-line of the
