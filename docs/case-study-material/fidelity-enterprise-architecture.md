@@ -74,7 +74,20 @@ Raw material for a case-study write-up. Unjudged; gaps are questions, not verdic
    - **Target, at minimum:** full redesign status. The whole UI in FDS, working largely as it does today (new colours and fonts, some simple layout changes).
    - **Why this way:** it's much closer to what the real application needs, so less translation and less work for the dev team. Jon expects his code won't go straight into the repo; at the least it's a far better reference.
    - **Longer term, if it holds up:** Jon works directly in the real repo on feature branches. For each change he uses whatever tool fits (Figma Make, or code directly for a simple change), makes the UI change, and the dev team takes it from there to production-ready.
-   - **Trade-offs and open:** `[[What does this approach cost: time away from other design work, risks, what developers think of it?]]`
+   - **Cost and timing** (Jon, 2026-12-22): an end-of-year experiment. It's a slow period with a code freeze, and the access setup Jon needed inside Fidelity had kept it on the back burner. Now there's time, so it isn't at the cost of other work. Jon sees little downside: if it fails, they learn what not to do. Upside: it could solve the handoff problem outright, or greatly raise his throughput.
+   - **Progress so far:** about 16 hours over a few days. A good facsimile of the site in FDS. He's building the scaffolding (page templates); a lot of refinement is still to come.
+   - **Open:** whether the dev team embraces it, and whether it's actually more useful to them.
+
+15. **The underlying problem: there's no source of truth for the UI** (Jon, 2026-12-22). Much of what Jon said here he marked as not printable; what's below is the neutral substance. Keep blame of the previous designer and the dev team out of the page.
+   - **What he inherited:** the previous way of working was fast and agile. A change that didn't exist in Figma was designed on top of a screenshot of the live site and handed over. Fast, but no source of truth: no design system, and the Figma files don't reflect the product.
+   - **What that produced:** layouts that differ for no reason. Listing pages differ by category; detail pages each differ in their own ways; requirements were added to pages wherever there was room.
+   - **Why he couldn't fix it at first:** the speed expected of him meant continuing to work the same way. No time to build a design system or rework the UI.
+   - **Example, the disposition pills** (the labels showing whether an item can be used): styled in five different places, so text colour and padding varied from page to page. Jon found this when he tried redesigning the homepage and the pills in the real repo, and Copilot explained why they differed.
+   - **His answer: move the source of truth into code.** Standardise the UI there: one definition per component, locked so it isn't changed on the fly ("we have buttons; don't make a new kind of button"). Use Figma where it helps. Later, perhaps rebuild the design in Figma for parity with the code, if direct Figma-to-code connections are approved.
+   - **What he wants to avoid:** busywork, such as a full Figma redesign that's out of date as soon as it's built because the live site drifts from it.
+   - **Future way of working:** Jon delivers a UI change as a feature branch in code. Even if developers rework it, the reference for how it should look is exact.
+   - **Jon's framing:** he needs to get control of the UI, and without direct Figma-to-code tools, working in code is how. "What they're doing is chaos and I can fix it, so I'm going to try to fix it" (not for print as worded).
+
 
 ## Open questions
 
