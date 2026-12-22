@@ -54,6 +54,14 @@ Raw material for a case-study write-up. Unjudged; gaps are questions, not verdic
 
 12. **Detail pages:** parked (Jon: "it's complicated", come back with more time). Suggestion put to him, not confirmed: lead with whether the tool is approved, what to use instead and who owns it.
 
+13. **How design reviews changed: agency proof versus trust** (Jon, 2026-12-22, offered as "the first thing that comes to mind"; he's unsure it belongs in the case study and will also think of a product decision).
+   - **At agencies:** clients needed a lot of proof before implementing anything. A fairly waterfall process: research (competitive, user), an audit of the site, findings and recommendations, approval, then a design phase of iterations and reviews. Every review had a presentation explaining what was done, what was found, what changed and why.
+   - **Why Jon relied on it:** it became the source of truth for why the project was where it was. Example: when the main client stakeholder changed mid-project and the new person asked "what are you all doing here?", the opening "meta slides" restated the objective, the goals and what was being changed and why. They might not be convinced, but the work stood on a foundation.
+   - **His habit:** he built the presentation from the start of the project as the working source-of-truth document, so it turned into the presentation naturally rather than being assembled from notes at the end.
+   - **At Fidelity:** he started doing the same. His manager interrupted and cut to the chase; he wanted the details. Jon was frustrated at first: the manager would see the end result and ask questions the presentation would have answered. Design reviews were 30 minutes; Jon wanted at least an hour; the manager refused.
+   - **The shift:** Jon moved to the manager's way. It was "kind of fine", and a lot less work. After it happened once more, Jon asked in a one-on-one whether he just wanted the end result. The manager: he trusts that Jon knows what he's doing, wants to see the best thing Jon could come up with, doesn't need to see how he got there, and knows that if something needs questioning, the other work exists and they can look at it.
+   - **Where Jon landed:** what felt like friction turned out fine. The original way still has merit: much of that work has to happen anyway and was always useful. He'd still like to add some documentation of design decisions, and how they were reached, to the process.
+
 ## Open questions
 
 - The two or three decisions that carry the story: situation, options, choice, cost.
