@@ -89,6 +89,8 @@ Raw material for a case-study write-up. Unjudged; gaps are questions, not verdic
    - **Jon's framing:** he needs to get control of the UI, and without direct Figma-to-code tools, working in code is how. "What they're doing is chaos and I can fix it, so I'm going to try to fix it" (not for print as worded).
 
 
+16. **What I'd do differently** (Jon, 2026-12-22): in the fall of his first year (2025) he proposed a full redesign and estimated six months, honestly, given his whole workload. The team chose agile, incremental changes instead. He wishes he'd done the redesign without asking first: a finished design, or at least something, even needing iteration, would have been easier to sell, and the work would largely be done. Now that he's more established, and with AI, he thinks he could do it much faster.
+
 ## Open questions
 
 - The two or three decisions that carry the story: situation, options, choice, cost.
