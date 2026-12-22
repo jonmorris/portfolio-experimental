@@ -121,4 +121,4 @@ That was the goal: cover the costs and end up with a couple of boards for myself
 
 ## What I'd do differently
 
-Nothing about the board. It's exactly what I wanted. As a product, though, it uses too much aluminium and brass: 8 to 10 pounds, expensive to make and ship, and a thin margin on a small run. Next might be another run of this version, if there's interest, and a Splinter Light with the same case designer: the same layout and requirements in a much smaller case that travels well.
+Nothing about the board. It's exactly what I wanted. As a product, though, it uses too much aluminium and brass: 8 to 10 pounds, expensive to make and ship, and a thin margin on a small run. A second run of this version is in progress. After that, I might make a Splinter Light with the same case designer: the same layout and requirements in a much smaller case that travels well.
