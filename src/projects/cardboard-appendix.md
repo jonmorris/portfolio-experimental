@@ -1,6 +1,7 @@
 ---
 title: "A rulebook for everyone at the table"
 name: "Cardboard Appendix"
+cover: "/assets/cardboard-appendix/cover.jpg"
 type: case-study
 year: 2026
 displayYear: "2023-2026"

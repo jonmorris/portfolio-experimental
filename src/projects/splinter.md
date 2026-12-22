@@ -1,6 +1,7 @@
 ---
 title: "The perfect 40% keyboard doesn’t exist..."
 name: "Splinter"
+cover: "/assets/leviathan-mech/splinter-cover.jpg"
 type: side
 year: 2025
 displayYear: "2024-2025"

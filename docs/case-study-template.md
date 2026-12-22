@@ -28,7 +28,7 @@ Better Trail is the one that already follows this template.)
 ```yaml
 title:    "Outcome-focused headline, not the project name"
 name:     "Project / Client Name"
-cover:    "/assets/<slug>/cover.png"   # card + hero image
+cover:    "/assets/<slug>/cover.jpg"   # project card image, 1280×800
 type:     case-study      # case-study | side
 year:     2025
 role:     "Senior UX Designer"

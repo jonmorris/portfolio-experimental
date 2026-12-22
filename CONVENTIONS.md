@@ -36,6 +36,7 @@ The standard is: after the change, there should be no file, function, import, or
 ## Content Model
 
 - `src/projects/*.md` — projects (work and side projects in one collection, told apart by `type`). Frontmatter fields are fixed: see `docs/adr/0005-project-content-model.md` and `0007-skills-cap-and-name-eyebrow.md`. Shared frontmatter lives in `src/projects/projects.json`.
+- **Project covers** — when a project gets its first usable image, make its card cover in the same change: 1280×800 (the card's 16:10), a JPEG named `cover.jpg` in the project's assets folder, set as `cover` in frontmatter. Built from the project's real images, simple enough to read at about 350px wide. A project with no images keeps the text placeholder.
 - `src/posts/*.md` — blog posts, filename `YYYY-MM-DD-slug.md`. Drafts set `permalink: false` and `eleventyExcludeFromCollections: true` (`docs/adr/0006-blog-drafts-in-repo-unpublished.md`). Shared frontmatter lives in `src/posts/posts.json`.
 - `src/examples/` — demo pages for the case-study template, kept out of the projects feed.
 - `src/previous case studies/` — earlier portfolio material, reference only (see Standing Principles).
