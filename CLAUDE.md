@@ -108,20 +108,3 @@ Default vocabulary: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-
 ### Domain docs
 
 Single-context: root `GLOSSARY.md` + `docs/adr/`. See `docs/agents/domain.md`.
-
-## Status note
-
-Whenever you finish a piece of work here, however small, write this project's
-Status note: `status/portfolio-experimental.md` in the private repo `jonmorris/dispatch`,
-following `status/README.md` there. The owner approves in advance pushing that
-one file to `main` in `dispatch`. If the session doesn't have `dispatch`, ask to
-add it, unless nobody is there to answer.
-
-Then end your message with one of these lines:
-
-- `Status note: saved.`
-- `Status note: not saved, because <reason>.` Then give the note itself, for the
-  owner to pass on.
-
-Keep the note's content out of this project's files, commits, pull requests,
-issues and comments.
