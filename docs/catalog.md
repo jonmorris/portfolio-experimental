@@ -123,7 +123,7 @@ From `jon-morris.com/delete/resume.php` (an archived page), employers before the
 
 ## AI personal-software experiments
 
-Small apps built with AI. `src/projects/personal-organization.md` (short page) describes "task management, calendars, and plans" built with AI; which repos it covers is `[[?]]`, so those rows say `[[?]]`.
+Small apps built with AI. `src/projects/personal-organization.md` (unpublished for now) describes "task management, calendars, and plans" built with AI; which repos it covers is `[[?]]`, so those rows say `[[?]]`.
 
 | Project | Client / employer | Year(s) | Role | What it was | Sources | On new site now |
 |---|---|---|---|---|---|---|
@@ -140,7 +140,7 @@ Small apps built with AI. `src/projects/personal-organization.md` (short page) d
 | meal-planner-simple | Own project | [[?]] | [[?]] | [[?]] | GitHub: `meal-planner-simple` | no |
 | memento-mori | Own project | [[?]] | [[?]] | [[?]] (Shares a name with the Memento Mori poster.) | GitHub: `memento-mori` | no |
 | my-tasks-app | Own project | [[?]] | [[?]] | [[?]] | GitHub: `my-tasks-app` | [[?]] |
-| Personal Organization | Own project | 2026 | Designer & Developer | Personal task management, calendars and plans, built with AI. | `src/projects/personal-organization.md` | short page |
+| Personal Organization | Own project | 2026 | Designer & Developer | Personal task management, calendars and plans, built with AI. | `src/projects/personal-organization.md` (page kept, unpublished) | no |
 | spell-slots | Own project | [[?]] | [[?]] | [[?]] | GitHub: `spell-slots` | no |
 | waiting-list | Own project | [[?]] | [[?]] | [[?]] | GitHub: `waiting-list` | no |
 | Watch-Collector | Own project | [[?]] | [[?]] | [[?]] | GitHub: `Watch-Collector` | no |
